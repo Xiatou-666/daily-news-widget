@@ -1,57 +1,57 @@
 {
-  "updated_at": "2026-11-29T03:58:27.569589+00:00",
+  "updated_at": "2026-11-30T04:31:58.339491+00:00",
   "categories": {
     "physics": [
       {
-        "title": "Vacuum correlation measures as",
-        "summary": "We show that in any $d$-dimensional CFT, the vacuum sandwiched Rényi mutual info",
-        "url": "https://arxiv.org/abs/2611.34922v1",
+        "title": "Invariant Phase-Space Boundari",
+        "summary": "Invariant phase-space boundaries and contracting bundles governing stationary Sc",
+        "url": "https://arxiv.org/abs/2611.36728v1",
         "source": "arXiv 量子物理",
-        "published": "2026-11-25T18:58:51Z",
+        "published": "2026-11-26T23:35:48Z",
         "category": "physics"
       },
       {
-        "title": "Bound Entanglement with Negati",
-        "summary": "We show that the Werner state $ρ= (23 I - 3\\,\\mathrm{SWAP})/1448$ on $\\mathbb{C}",
-        "url": "https://arxiv.org/abs/2611.34921v1",
+        "title": "Generalized Middle Convolution",
+        "summary": "Given a monodromy representation on a punctured sphere, middle convolution produ",
+        "url": "https://arxiv.org/abs/2611.36687v1",
         "source": "arXiv 量子物理",
-        "published": "2026-11-25T18:58:48Z",
+        "published": "2026-11-26T22:07:34Z",
         "category": "physics"
       }
     ],
     "ai": [
       {
-        "title": "Edge AI Daily 早报（11月29日） - 钛媒体",
-        "summary": "Edge AI Daily 早报（11月29日） &nbsp;&nbsp; 钛媒体",
-        "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE91ckdDQjNsQ0FWeXlKTDMtNzNfU01nWDJpWGUwOTJ1RkNwdVIzTm1WQnp1YXlkYXdiS2hCRGFFQ0FpeTd5T213QmdaZnE?oc=5",
+        "title": "智能物流、养老照护、工程施工……11项AI场景需求在中关村这",
+        "summary": "智能物流、养老照护、工程施工……11项AI场景需求在中关村这场活动中集中对接 &nbsp;&nbsp; 国际科技创新中心",
+        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5iYWZGY1g5RDF6QzFSbkZtTGtwZEtuME1Ic1FYSTR5dzlhSndWQ25GUHYzSm9IZnpRN2IwVnhrdEEwMWlSMU82QV9LYUF0ZXU3MlZDcG5xRk5wb2I4ZmFKOWF4WW5YYTdaeDI4NUQ5eWY?oc=5",
         "source": "Google News 人工智能",
-        "published": "Sun, 29 Nov 2026 00:44:00 GMT",
+        "published": "Mon, 30 Nov 2026 02:35:43 GMT",
         "category": "ai"
       },
       {
-        "title": "太极大模型 - 东风汽车集团有限公司",
-        "summary": "太极大模型 &nbsp;&nbsp; 东风汽车集团有限公司",
-        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5hNnl3cjZvX1pMSk44ZHRNNU1uQjUxT2FLRkw2bEhyNjBVQURNaE9WamNsZV9WR1dFTThDZWt0N2JRcGdkclZBNDJ6X3E0c1BBZWtibl9vd21KZzh5LXA1dUd0cmZGdw?oc=5",
+        "title": "永州市小学“人工智能+教育”应用场景展示与交流活动在春江小学",
+        "summary": "永州市小学“人工智能+教育”应用场景展示与交流活动在春江小学举办 &nbsp;&nbsp; 永州市人民政府",
+        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNb05kNVo3Mk5nVmRFUF83QnQ1MEUwblZIMEN1a0U3eTNtNTVNUG5sS3d5aEtsMEtJUVVJZnVHUktwem5UbkM3dFAtSDdOeHk4QVJDQ1hEdzFQVGJkY1dIUm1TMjJsQ3BtWG0xUXZyZWFhTnlLeEM1VEprYXJZeXBWQ1hDWDl6Rklf?oc=5",
         "source": "Google News 人工智能",
-        "published": "Sat, 28 Nov 2026 11:51:25 GMT",
+        "published": "Mon, 30 Nov 2026 02:58:00 GMT",
         "category": "ai"
       }
     ],
     "tech": [
       {
-        "title": "第六届新能源与电力工程国际学术会议召开 - 科学网—新闻",
-        "summary": "第六届新能源与电力工程国际学术会议召开 &nbsp;&nbsp; 科学网—新闻",
-        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBHSVFrUE1JQ1JFblJrM1lBN2pWeW9jb1lNaGVCQ1dCUjA0SEhrTWVqaFVJRi1vMTJBbkhJeV9XUXBrNmhyM19pWW54cXVsQjNINHQzZUd2czZkUTN3a29VUXl1N0I0Zw?oc=5",
+        "title": "平头哥之外，阿里云为何押注另一条芯片路线？ - 东方财富",
+        "summary": "平头哥之外，阿里云为何押注另一条芯片路线？ &nbsp;&nbsp; 东方财富",
+        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5aYlVlaDBKOV84SmhLLVhFT0tIWUI4S2lEZnU5ekY1UUw3MEwzaXh1bDlwMHBUWmt3VjVEQ3NuSWRXN1RfMUNIS19ySnl0R256QW9Pdks3eDBLOVpxT3pRQV9yRjlzUQ?oc=5",
         "source": "Google News 科技发展",
-        "published": "Sun, 29 Nov 2026 01:47:35 GMT",
+        "published": "Mon, 30 Nov 2026 02:05:41 GMT",
         "category": "tech"
       },
       {
-        "title": "芯片“住楼房”，江水为算力“装空调” - 长江网",
-        "summary": "芯片“住楼房”，江水为算力“装空调” &nbsp;&nbsp; 长江网",
-        "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1CbjdjN2VXRWxRZEdGcXFJQnhXeFJLdHU4VjZNZWp0NGV4WUxya2tHV2VVdjRpZ1Z1QnBLaWJOUU5mSEkzTWgwbHlqQV8ycGdDV1NqbGVudThBZXdYQ3pCUFNB?oc=5",
+        "title": "风光独好 向新攀高——酒泉市新能源及新能源装备制造产业发展综",
+        "summary": "风光独好 向新攀高——酒泉市新能源及新能源装备制造产业发展综述 &nbsp;&nbsp; 新华网甘肃",
+        "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOa2FTS3hlT0RtWXM3NGYwMWF2RW91QkJkUGZmN2xSTm5BSWxoWm05eTVncjljbEIxbFJJaXBnZFUtcTl2b0g5QUVzYWowOEh5eUxtek1UN1dNNXJuVmQ0blJBMk1RR1ByWG1QZ3hiMDFsTkhJOFdIZVVVLXNjeGFraDdR?oc=5",
         "source": "Google News 科技发展",
-        "published": "Sun, 29 Nov 2026 01:54:00 GMT",
+        "published": "Mon, 30 Nov 2026 01:00:21 GMT",
         "category": "tech"
       }
     ],
@@ -76,51 +76,51 @@
   },
   "items": [
     {
-      "title": "Vacuum correlation measures as",
-      "summary": "We show that in any $d$-dimensional CFT, the vacuum sandwiched Rényi mutual info",
-      "url": "https://arxiv.org/abs/2611.34922v1",
+      "title": "Invariant Phase-Space Boundari",
+      "summary": "Invariant phase-space boundaries and contracting bundles governing stationary Sc",
+      "url": "https://arxiv.org/abs/2611.36728v1",
       "source": "arXiv 量子物理",
-      "published": "2026-11-25T18:58:51Z",
+      "published": "2026-11-26T23:35:48Z",
       "category": "physics"
     },
     {
-      "title": "Bound Entanglement with Negati",
-      "summary": "We show that the Werner state $ρ= (23 I - 3\\,\\mathrm{SWAP})/1448$ on $\\mathbb{C}",
-      "url": "https://arxiv.org/abs/2611.34921v1",
+      "title": "Generalized Middle Convolution",
+      "summary": "Given a monodromy representation on a punctured sphere, middle convolution produ",
+      "url": "https://arxiv.org/abs/2611.36687v1",
       "source": "arXiv 量子物理",
-      "published": "2026-11-25T18:58:48Z",
+      "published": "2026-11-26T22:07:34Z",
       "category": "physics"
     },
     {
-      "title": "Edge AI Daily 早报（11月29日） - 钛媒体",
-      "summary": "Edge AI Daily 早报（11月29日） &nbsp;&nbsp; 钛媒体",
-      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE91ckdDQjNsQ0FWeXlKTDMtNzNfU01nWDJpWGUwOTJ1RkNwdVIzTm1WQnp1YXlkYXdiS2hCRGFFQ0FpeTd5T213QmdaZnE?oc=5",
+      "title": "智能物流、养老照护、工程施工……11项AI场景需求在中关村这",
+      "summary": "智能物流、养老照护、工程施工……11项AI场景需求在中关村这场活动中集中对接 &nbsp;&nbsp; 国际科技创新中心",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5iYWZGY1g5RDF6QzFSbkZtTGtwZEtuME1Ic1FYSTR5dzlhSndWQ25GUHYzSm9IZnpRN2IwVnhrdEEwMWlSMU82QV9LYUF0ZXU3MlZDcG5xRk5wb2I4ZmFKOWF4WW5YYTdaeDI4NUQ5eWY?oc=5",
       "source": "Google News 人工智能",
-      "published": "Sun, 29 Nov 2026 00:44:00 GMT",
+      "published": "Mon, 30 Nov 2026 02:35:43 GMT",
       "category": "ai"
     },
     {
-      "title": "太极大模型 - 东风汽车集团有限公司",
-      "summary": "太极大模型 &nbsp;&nbsp; 东风汽车集团有限公司",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5hNnl3cjZvX1pMSk44ZHRNNU1uQjUxT2FLRkw2bEhyNjBVQURNaE9WamNsZV9WR1dFTThDZWt0N2JRcGdkclZBNDJ6X3E0c1BBZWtibl9vd21KZzh5LXA1dUd0cmZGdw?oc=5",
+      "title": "永州市小学“人工智能+教育”应用场景展示与交流活动在春江小学",
+      "summary": "永州市小学“人工智能+教育”应用场景展示与交流活动在春江小学举办 &nbsp;&nbsp; 永州市人民政府",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNb05kNVo3Mk5nVmRFUF83QnQ1MEUwblZIMEN1a0U3eTNtNTVNUG5sS3d5aEtsMEtJUVVJZnVHUktwem5UbkM3dFAtSDdOeHk4QVJDQ1hEdzFQVGJkY1dIUm1TMjJsQ3BtWG0xUXZyZWFhTnlLeEM1VEprYXJZeXBWQ1hDWDl6Rklf?oc=5",
       "source": "Google News 人工智能",
-      "published": "Sat, 28 Nov 2026 11:51:25 GMT",
+      "published": "Mon, 30 Nov 2026 02:58:00 GMT",
       "category": "ai"
     },
     {
-      "title": "第六届新能源与电力工程国际学术会议召开 - 科学网—新闻",
-      "summary": "第六届新能源与电力工程国际学术会议召开 &nbsp;&nbsp; 科学网—新闻",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBHSVFrUE1JQ1JFblJrM1lBN2pWeW9jb1lNaGVCQ1dCUjA0SEhrTWVqaFVJRi1vMTJBbkhJeV9XUXBrNmhyM19pWW54cXVsQjNINHQzZUd2czZkUTN3a29VUXl1N0I0Zw?oc=5",
+      "title": "平头哥之外，阿里云为何押注另一条芯片路线？ - 东方财富",
+      "summary": "平头哥之外，阿里云为何押注另一条芯片路线？ &nbsp;&nbsp; 东方财富",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5aYlVlaDBKOV84SmhLLVhFT0tIWUI4S2lEZnU5ekY1UUw3MEwzaXh1bDlwMHBUWmt3VjVEQ3NuSWRXN1RfMUNIS19ySnl0R256QW9Pdks3eDBLOVpxT3pRQV9yRjlzUQ?oc=5",
       "source": "Google News 科技发展",
-      "published": "Sun, 29 Nov 2026 01:47:35 GMT",
+      "published": "Mon, 30 Nov 2026 02:05:41 GMT",
       "category": "tech"
     },
     {
-      "title": "芯片“住楼房”，江水为算力“装空调” - 长江网",
-      "summary": "芯片“住楼房”，江水为算力“装空调” &nbsp;&nbsp; 长江网",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1CbjdjN2VXRWxRZEdGcXFJQnhXeFJLdHU4VjZNZWp0NGV4WUxya2tHV2VVdjRpZ1Z1QnBLaWJOUU5mSEkzTWgwbHlqQV8ycGdDV1NqbGVudThBZXdYQ3pCUFNB?oc=5",
+      "title": "风光独好 向新攀高——酒泉市新能源及新能源装备制造产业发展综",
+      "summary": "风光独好 向新攀高——酒泉市新能源及新能源装备制造产业发展综述 &nbsp;&nbsp; 新华网甘肃",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOa2FTS3hlT0RtWXM3NGYwMWF2RW91QkJkUGZmN2xSTm5BSWxoWm05eTVncjljbEIxbFJJaXBnZFUtcTl2b0g5QUVzYWowOEh5eUxtek1UN1dNNXJuVmQ0blJBMk1RR1ByWG1QZ3hiMDFsTkhJOFdIZVVVLXNjeGFraDdR?oc=5",
       "source": "Google News 科技发展",
-      "published": "Sun, 29 Nov 2026 01:54:00 GMT",
+      "published": "Mon, 30 Nov 2026 01:00:21 GMT",
       "category": "tech"
     },
     {
