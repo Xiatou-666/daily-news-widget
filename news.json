@@ -1,61 +1,69 @@
 {
-  "updated_at": "2026-12-02T18:34:14.013100+00:00",
+  "updated_at": "2026-12-03T22:20:12.162876+00:00",
   "categories": {
     "physics": [
       {
-        "title": "Understanding how Island Conne",
-        "summary": "Island models distribute evolutionary search across subpopulations, and the conn",
-        "url": "https://arxiv.org/abs/2612.02426v1",
+        "title": "Thermodynamic uncertainty rela",
+        "summary": "We derive thermodynamic uncertainty relations for a chiral quantum machine with ",
+        "url": "https://arxiv.org/abs/2612.04346v1",
         "source": "arXiv 量子物理",
-        "published": "2026-12-01T18:56:51Z",
+        "published": "2026-12-02T18:58:18Z",
         "category": "physics"
       },
       {
-        "title": "Thermodynamic limits of a quas",
-        "summary": "Recently, Anthropic released a quantum algorithm with quasi-polynomial running t",
-        "url": "https://arxiv.org/abs/2612.02416v1",
+        "title": "Flavor-incoherent Luttinger li",
+        "summary": "Long-standing results in quantum field theory imply that local measurements cann",
+        "url": "https://arxiv.org/abs/2612.04345v1",
         "source": "arXiv 量子物理",
-        "published": "2026-12-01T18:51:41Z",
+        "published": "2026-12-02T18:57:23Z",
         "category": "physics"
       }
     ],
     "ai": [
       {
-        "title": "2026人工智能与产业数字化创新论坛在博鳌举行 共筑数智产业",
-        "summary": "2026人工智能与产业数字化创新论坛在博鳌举行 共筑数智产业新生态 &nbsp;&nbsp; 新华网",
-        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPSlV5bl9ZR0Q2dXp1Tkt4NS1oM0w0V3hYR05UTk9qWkEtNF9jR0pydmR0UVZIRW5oRzM1Uk5rQ05EVUJnU0JfUUdLSjIzZFkyUEE0eFo5dGRtU1BHbDZqSVdvMVVWWVRJRUhEZ2pqM1NOZGJDTHhTNElzV05SVG84R3M2QQ?oc=5",
+        "title": "多国学者聚港研讨人机共生时代AI全球治理 - 国务院港澳事务",
+        "summary": "多国学者聚港研讨人机共生时代AI全球治理 &nbsp;&nbsp; 国务院港澳事务办公室",
+        "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBWblBlU0sxVHZldFFMSUVhTDVnTEp6MEVNbVo3RjRXOE84dFRtaVRwZFdXZEpFMnJabjNjaE1tZUVPQ2pRUVNjRzNET19BTnY3Uks2QkhDVFhuV2lwdUhZU3g0VVowUTNra2lveVVDMkNpcmNJQzZVdUZn?oc=5",
         "source": "Google News 人工智能",
-        "published": "Wed, 02 Dec 2026 13:30:20 GMT",
+        "published": "Thu, 03 Dec 2026 10:45:02 GMT",
         "category": "ai"
       },
       {
-        "title": "深瞳丨世界模型：AI通向物理现实的钥匙 - 中国科技网",
-        "summary": "深瞳丨世界模型：AI通向物理现实的钥匙 &nbsp;&nbsp; 中国科技网",
-        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1FRjB6dVpxVUlZMlFjT1VuSmItWFp6TElTQXdEU0o1V1dxYTNIT1RUTUNQWHQ3MTBNTHJicHgydE1vazJuWmRjclpsaTdiaWlsSlo2c19WVl9DR0dQdUNLbUFYMTlRWF9MLWE3enpIODI?oc=5",
+        "title": "拟服务超2万家，人工智能赋能中小企业全国行启动 - 求是",
+        "summary": "拟服务超2万家，人工智能赋能中小企业全国行启动 &nbsp;&nbsp; 求是",
+        "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5VWGhHYm1RbnBlaHViNnBLemtGek1SeGdLOFBVckZPbG5wQ0NDNzZDaDRaZDRqaU42d25HYnZwbmFHYnZlSm1hS3hVMVJubUFmWWZuSlR6bjVyanlPWDBZZFpaay1OeHppdUE1TmdYcV9ySUFEdmE4TlVTSEE?oc=5",
         "source": "Google News 人工智能",
-        "published": "Wed, 02 Dec 2026 12:34:07 GMT",
+        "published": "Thu, 03 Dec 2026 08:00:01 GMT",
         "category": "ai"
       }
     ],
     "tech": [
       {
-        "title": "上海关键技术研发计划“新能源技术攻关”项目立项 - 科学网—",
-        "summary": "上海关键技术研发计划“新能源技术攻关”项目立项 &nbsp;&nbsp; 科学网—新闻",
-        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBMMUZDajBkSDUweDJVSV9NSFRiSXZzbjRmc0J2Q3dSMHBSVzNmX2xQOFRqMTBvVjdVYXRUNndLZXM4R211VXVBbkFGNVRsVDdkbjBvQXBzWHMzNnhraGlXVVlZQTRLdw?oc=5",
+        "title": "美议员称黄仁勋承认部分芯片流向中国 卢比奥强调国安追责 - ",
+        "summary": "美议员称黄仁勋承认部分芯片流向中国 卢比奥强调国安追责 &nbsp;&nbsp; DW.com",
+        "url": "https://news.google.com/rss/articles/CBMirAJBVV95cUxOVkNTRTNLQ2dCdHdWSU45YTA1d2NZNWxkdUpQZmdZVEJjOTE2QUVSeUNHeTgwM1IwUkVSckFud2ZocHZGYWlNYjZoQnYyM2NwV2Z2bGdQYW5mTmprb3BFVElkRjBReGs1X0NNMkR5ZXBoS1pydW0zZkhQdHV3S1kxb0xZdEwxZzNDNG1KekhWSldqbEZuQ2RSTGE2dzIwbTVmcXhBanFKbE1HZ2dFRDJqN25DWGxLOFhlRjFMMnhLbWFCbzZZMGFFWnlvLXpqU3h0eGg5UlFEc1FXR2FYVTBNOXF0WkR6TFAtd2RCNnQyakptWFozbW9nU1JjMVJmVVIyNUJZcEhVTEhkcGVGOU94TEFyeXQycDd2bXRxT3hBVklTbzg3eVVpekR4SHHSAawCQVVfeXFMT0Y2Q0hFbUpGNi1aanIzM2hEUWVZdUFJa244VUF2NHpFQkw4ZzA4Qko4SnBXX01wQnQ2TkZmdUtqRlBxamUxZng0dHFwMG1oNFkwMDRGVjB5Z3ZYVnJHLUVDbl9jVkI0SDc2VTdWdGtFQldidnd0OTBsMTMxNkRzbjBNWHMyQnpsRkdIRmN2TTZqT0szM2RVWXVvaVd2SEstM08xSXNhRzRqaUdiNy1udkRRSWhiUWloRUhoMkRacDRiZXJLWW16Tk1za0xpb3ZlSFM2WXJWaGxmSTNyZlEwOTVwem9Fa3lvaVdPTUpHSUZvSjhiT2pKMTJYbksyRnNNQnpmb3cxdDBaaEdMWkN4VnFIZ0ZocFV0dWt3LUhucm01ME1TWEtfUldvSXYy?oc=5",
         "source": "Google News 科技发展",
-        "published": "Wed, 02 Dec 2026 10:41:46 GMT",
+        "published": "Thu, 03 Dec 2026 09:36:48 GMT",
         "category": "tech"
       },
       {
-        "title": "英伟达算力芯片长期合约面临价格回落 虚实几何？ - 证券时报",
-        "summary": "英伟达算力芯片长期合约面临价格回落 虚实几何？ &nbsp;&nbsp; 证券时报网",
-        "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE45TmpybU5CWlIwLXpHUTFZUDQzWk5JVk1zYm1CSU9IdTZ6U2hIT2JDM2NrUGI5a0ZUUmRwZFhpWVBEMU5QMlpSVkVPTFFwQnVnQlRrbGF2TGJKak15?oc=5",
+        "title": "关于2027年度西藏自治区中央引导地方科技发展资金拟立项目的",
+        "summary": "关于2027年度西藏自治区中央引导地方科技发展资金拟立项目的公示 &nbsp;&nbsp; 西藏自治区科学技术厅",
+        "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9vTDdCcy1yS3VBY2o5eDhDRXRVcGRnVHVOb1RhdlpPSGVucTdoUDMwNURXdWVHWGlmVkdEQi1oRnR6TFZQaWppelJqRVVaZ0tBelZBZkg3REhCeVlqUTl5WUw1SFlOT2Q3RWhLX3oxdzluZVVlSVhYb2p5QQ?oc=5",
         "source": "Google News 科技发展",
-        "published": "Wed, 02 Dec 2026 11:03:11 GMT",
+        "published": "Thu, 03 Dec 2026 09:32:40 GMT",
         "category": "tech"
       }
     ],
     "github": [
+      {
+        "title": "How do you build securely when",
+        "summary": "AI writes more code, faster, but security still needs your judgment. See how Git",
+        "url": "https://blog.github.com/security/application-security/how-do-you-build-securely-when-ai-is-writing-more-of-the-code/",
+        "source": "GitHub Blog",
+        "published": "Wed, 02 Dec 2026 18:30:34 +0000",
+        "category": "github"
+      },
       {
         "title": "More agents, fewer blind spots",
         "summary": "How Copilot code review combines independent AI reviewers to find more bugs with",
@@ -63,65 +71,65 @@
         "source": "GitHub Blog",
         "published": "Mon, 30 Nov 2026 17:30:00 +0000",
         "category": "github"
-      },
-      {
-        "title": "Private vulnerability reportin",
-        "summary": "More repositories are opening a private channel for vulnerability reports—and re",
-        "url": "https://blog.github.com/security/vulnerability-research/private-vulnerability-reporting-is-reshaping-open-source-security-on-github/",
-        "source": "GitHub Blog",
-        "published": "Mon, 30 Nov 2026 16:00:00 +0000",
-        "category": "github"
       }
     ]
   },
   "items": [
     {
-      "title": "Understanding how Island Conne",
-      "summary": "Island models distribute evolutionary search across subpopulations, and the conn",
-      "url": "https://arxiv.org/abs/2612.02426v1",
+      "title": "Thermodynamic uncertainty rela",
+      "summary": "We derive thermodynamic uncertainty relations for a chiral quantum machine with ",
+      "url": "https://arxiv.org/abs/2612.04346v1",
       "source": "arXiv 量子物理",
-      "published": "2026-12-01T18:56:51Z",
+      "published": "2026-12-02T18:58:18Z",
       "category": "physics"
     },
     {
-      "title": "Thermodynamic limits of a quas",
-      "summary": "Recently, Anthropic released a quantum algorithm with quasi-polynomial running t",
-      "url": "https://arxiv.org/abs/2612.02416v1",
+      "title": "Flavor-incoherent Luttinger li",
+      "summary": "Long-standing results in quantum field theory imply that local measurements cann",
+      "url": "https://arxiv.org/abs/2612.04345v1",
       "source": "arXiv 量子物理",
-      "published": "2026-12-01T18:51:41Z",
+      "published": "2026-12-02T18:57:23Z",
       "category": "physics"
     },
     {
-      "title": "2026人工智能与产业数字化创新论坛在博鳌举行 共筑数智产业",
-      "summary": "2026人工智能与产业数字化创新论坛在博鳌举行 共筑数智产业新生态 &nbsp;&nbsp; 新华网",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPSlV5bl9ZR0Q2dXp1Tkt4NS1oM0w0V3hYR05UTk9qWkEtNF9jR0pydmR0UVZIRW5oRzM1Uk5rQ05EVUJnU0JfUUdLSjIzZFkyUEE0eFo5dGRtU1BHbDZqSVdvMVVWWVRJRUhEZ2pqM1NOZGJDTHhTNElzV05SVG84R3M2QQ?oc=5",
+      "title": "多国学者聚港研讨人机共生时代AI全球治理 - 国务院港澳事务",
+      "summary": "多国学者聚港研讨人机共生时代AI全球治理 &nbsp;&nbsp; 国务院港澳事务办公室",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBWblBlU0sxVHZldFFMSUVhTDVnTEp6MEVNbVo3RjRXOE84dFRtaVRwZFdXZEpFMnJabjNjaE1tZUVPQ2pRUVNjRzNET19BTnY3Uks2QkhDVFhuV2lwdUhZU3g0VVowUTNra2lveVVDMkNpcmNJQzZVdUZn?oc=5",
       "source": "Google News 人工智能",
-      "published": "Wed, 02 Dec 2026 13:30:20 GMT",
+      "published": "Thu, 03 Dec 2026 10:45:02 GMT",
       "category": "ai"
     },
     {
-      "title": "深瞳丨世界模型：AI通向物理现实的钥匙 - 中国科技网",
-      "summary": "深瞳丨世界模型：AI通向物理现实的钥匙 &nbsp;&nbsp; 中国科技网",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1FRjB6dVpxVUlZMlFjT1VuSmItWFp6TElTQXdEU0o1V1dxYTNIT1RUTUNQWHQ3MTBNTHJicHgydE1vazJuWmRjclpsaTdiaWlsSlo2c19WVl9DR0dQdUNLbUFYMTlRWF9MLWE3enpIODI?oc=5",
+      "title": "拟服务超2万家，人工智能赋能中小企业全国行启动 - 求是",
+      "summary": "拟服务超2万家，人工智能赋能中小企业全国行启动 &nbsp;&nbsp; 求是",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5VWGhHYm1RbnBlaHViNnBLemtGek1SeGdLOFBVckZPbG5wQ0NDNzZDaDRaZDRqaU42d25HYnZwbmFHYnZlSm1hS3hVMVJubUFmWWZuSlR6bjVyanlPWDBZZFpaay1OeHppdUE1TmdYcV9ySUFEdmE4TlVTSEE?oc=5",
       "source": "Google News 人工智能",
-      "published": "Wed, 02 Dec 2026 12:34:07 GMT",
+      "published": "Thu, 03 Dec 2026 08:00:01 GMT",
       "category": "ai"
     },
     {
-      "title": "上海关键技术研发计划“新能源技术攻关”项目立项 - 科学网—",
-      "summary": "上海关键技术研发计划“新能源技术攻关”项目立项 &nbsp;&nbsp; 科学网—新闻",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBMMUZDajBkSDUweDJVSV9NSFRiSXZzbjRmc0J2Q3dSMHBSVzNmX2xQOFRqMTBvVjdVYXRUNndLZXM4R211VXVBbkFGNVRsVDdkbjBvQXBzWHMzNnhraGlXVVlZQTRLdw?oc=5",
+      "title": "美议员称黄仁勋承认部分芯片流向中国 卢比奥强调国安追责 - ",
+      "summary": "美议员称黄仁勋承认部分芯片流向中国 卢比奥强调国安追责 &nbsp;&nbsp; DW.com",
+      "url": "https://news.google.com/rss/articles/CBMirAJBVV95cUxOVkNTRTNLQ2dCdHdWSU45YTA1d2NZNWxkdUpQZmdZVEJjOTE2QUVSeUNHeTgwM1IwUkVSckFud2ZocHZGYWlNYjZoQnYyM2NwV2Z2bGdQYW5mTmprb3BFVElkRjBReGs1X0NNMkR5ZXBoS1pydW0zZkhQdHV3S1kxb0xZdEwxZzNDNG1KekhWSldqbEZuQ2RSTGE2dzIwbTVmcXhBanFKbE1HZ2dFRDJqN25DWGxLOFhlRjFMMnhLbWFCbzZZMGFFWnlvLXpqU3h0eGg5UlFEc1FXR2FYVTBNOXF0WkR6TFAtd2RCNnQyakptWFozbW9nU1JjMVJmVVIyNUJZcEhVTEhkcGVGOU94TEFyeXQycDd2bXRxT3hBVklTbzg3eVVpekR4SHHSAawCQVVfeXFMT0Y2Q0hFbUpGNi1aanIzM2hEUWVZdUFJa244VUF2NHpFQkw4ZzA4Qko4SnBXX01wQnQ2TkZmdUtqRlBxamUxZng0dHFwMG1oNFkwMDRGVjB5Z3ZYVnJHLUVDbl9jVkI0SDc2VTdWdGtFQldidnd0OTBsMTMxNkRzbjBNWHMyQnpsRkdIRmN2TTZqT0szM2RVWXVvaVd2SEstM08xSXNhRzRqaUdiNy1udkRRSWhiUWloRUhoMkRacDRiZXJLWW16Tk1za0xpb3ZlSFM2WXJWaGxmSTNyZlEwOTVwem9Fa3lvaVdPTUpHSUZvSjhiT2pKMTJYbksyRnNNQnpmb3cxdDBaaEdMWkN4VnFIZ0ZocFV0dWt3LUhucm01ME1TWEtfUldvSXYy?oc=5",
       "source": "Google News 科技发展",
-      "published": "Wed, 02 Dec 2026 10:41:46 GMT",
+      "published": "Thu, 03 Dec 2026 09:36:48 GMT",
       "category": "tech"
     },
     {
-      "title": "英伟达算力芯片长期合约面临价格回落 虚实几何？ - 证券时报",
-      "summary": "英伟达算力芯片长期合约面临价格回落 虚实几何？ &nbsp;&nbsp; 证券时报网",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE45TmpybU5CWlIwLXpHUTFZUDQzWk5JVk1zYm1CSU9IdTZ6U2hIT2JDM2NrUGI5a0ZUUmRwZFhpWVBEMU5QMlpSVkVPTFFwQnVnQlRrbGF2TGJKak15?oc=5",
+      "title": "关于2027年度西藏自治区中央引导地方科技发展资金拟立项目的",
+      "summary": "关于2027年度西藏自治区中央引导地方科技发展资金拟立项目的公示 &nbsp;&nbsp; 西藏自治区科学技术厅",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9vTDdCcy1yS3VBY2o5eDhDRXRVcGRnVHVOb1RhdlpPSGVucTdoUDMwNURXdWVHWGlmVkdEQi1oRnR6TFZQaWppelJqRVVaZ0tBelZBZkg3REhCeVlqUTl5WUw1SFlOT2Q3RWhLX3oxdzluZVVlSVhYb2p5QQ?oc=5",
       "source": "Google News 科技发展",
-      "published": "Wed, 02 Dec 2026 11:03:11 GMT",
+      "published": "Thu, 03 Dec 2026 09:32:40 GMT",
       "category": "tech"
+    },
+    {
+      "title": "How do you build securely when",
+      "summary": "AI writes more code, faster, but security still needs your judgment. See how Git",
+      "url": "https://blog.github.com/security/application-security/how-do-you-build-securely-when-ai-is-writing-more-of-the-code/",
+      "source": "GitHub Blog",
+      "published": "Wed, 02 Dec 2026 18:30:34 +0000",
+      "category": "github"
     },
     {
       "title": "More agents, fewer blind spots",
@@ -129,14 +137,6 @@
       "url": "https://blog.github.com/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/",
       "source": "GitHub Blog",
       "published": "Mon, 30 Nov 2026 17:30:00 +0000",
-      "category": "github"
-    },
-    {
-      "title": "Private vulnerability reportin",
-      "summary": "More repositories are opening a private channel for vulnerability reports—and re",
-      "url": "https://blog.github.com/security/vulnerability-research/private-vulnerability-reporting-is-reshaping-open-source-security-on-github/",
-      "source": "GitHub Blog",
-      "published": "Mon, 30 Nov 2026 16:00:00 +0000",
       "category": "github"
     }
   ]
