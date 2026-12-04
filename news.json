@@ -1,57 +1,57 @@
 {
-  "updated_at": "2026-12-03T22:20:12.162876+00:00",
+  "updated_at": "2026-12-04T11:41:15.705110+00:00",
   "categories": {
     "physics": [
       {
-        "title": "Thermodynamic uncertainty rela",
-        "summary": "We derive thermodynamic uncertainty relations for a chiral quantum machine with ",
-        "url": "https://arxiv.org/abs/2612.04346v1",
+        "title": "Polaron quantum Zeno effect an",
+        "summary": "Electron-phonon interactions govern phenomena in quantum matter, ranging from po",
+        "url": "https://arxiv.org/abs/2612.06317v1",
         "source": "arXiv 量子物理",
-        "published": "2026-12-02T18:58:18Z",
+        "published": "2026-12-03T18:59:48Z",
         "category": "physics"
       },
       {
-        "title": "Flavor-incoherent Luttinger li",
-        "summary": "Long-standing results in quantum field theory imply that local measurements cann",
-        "url": "https://arxiv.org/abs/2612.04345v1",
+        "title": "Low-entanglement tensor-networ",
+        "summary": "We treat the simulation of a quantum reservoir by matrix product density operato",
+        "url": "https://arxiv.org/abs/2612.06309v1",
         "source": "arXiv 量子物理",
-        "published": "2026-12-02T18:57:23Z",
+        "published": "2026-12-03T18:59:09Z",
         "category": "physics"
       }
     ],
     "ai": [
       {
-        "title": "多国学者聚港研讨人机共生时代AI全球治理 - 国务院港澳事务",
-        "summary": "多国学者聚港研讨人机共生时代AI全球治理 &nbsp;&nbsp; 国务院港澳事务办公室",
-        "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBWblBlU0sxVHZldFFMSUVhTDVnTEp6MEVNbVo3RjRXOE84dFRtaVRwZFdXZEpFMnJabjNjaE1tZUVPQ2pRUVNjRzNET19BTnY3Uks2QkhDVFhuV2lwdUhZU3g0VVowUTNra2lveVVDMkNpcmNJQzZVdUZn?oc=5",
+        "title": "大湾区首个“人工智能＋人力资源服务”专项赛在穗收官 - 粤港",
+        "summary": "大湾区首个“人工智能＋人力资源服务”专项赛在穗收官 &nbsp;&nbsp; 粤港澳大湾区门户网",
+        "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE02MjhIdHZaa0tncjJnMjFYZFlEcFB1V2J3czl4Sl9QeTlkenp2N01tbHg4Zi1QQTRlRHVKM0JjTExUV0NuVjNvcXNEWU1vLXpfRk5FRE1vVHpnTGp2N3hNSVpsODhpbU4wQnpWQkxKMkQ0bk0?oc=5",
         "source": "Google News 人工智能",
-        "published": "Thu, 03 Dec 2026 10:45:02 GMT",
+        "published": "Fri, 04 Dec 2026 09:49:12 GMT",
         "category": "ai"
       },
       {
-        "title": "拟服务超2万家，人工智能赋能中小企业全国行启动 - 求是",
-        "summary": "拟服务超2万家，人工智能赋能中小企业全国行启动 &nbsp;&nbsp; 求是",
-        "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5VWGhHYm1RbnBlaHViNnBLemtGek1SeGdLOFBVckZPbG5wQ0NDNzZDaDRaZDRqaU42d25HYnZwbmFHYnZlSm1hS3hVMVJubUFmWWZuSlR6bjVyanlPWDBZZFpaay1OeHppdUE1TmdYcV9ySUFEdmE4TlVTSEE?oc=5",
+        "title": "欧洲人工智能想突围，不能只啃规则老本（环球走笔） - 人民日",
+        "summary": "欧洲人工智能想突围，不能只啃规则老本（环球走笔） &nbsp;&nbsp; 人民日报",
+        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFA0WTJJVVBsZnEwbzh0NS04X25rUk5ROEhUS2diSUo4T0Y0am04TUt1bEZJMENSRzdyVTVEbXk5QUp6c2F0Y0pZa1FObzRxQ0VPVXh3LXJMN2EtSmNTUXp6cWtGY0VIYjZ4MEdmdDRQMDZUQzVpMlV2R0l1ZXZYTVE?oc=5",
         "source": "Google News 人工智能",
-        "published": "Thu, 03 Dec 2026 08:00:01 GMT",
+        "published": "Fri, 04 Dec 2026 06:25:30 GMT",
         "category": "ai"
       }
     ],
     "tech": [
       {
-        "title": "美议员称黄仁勋承认部分芯片流向中国 卢比奥强调国安追责 - ",
-        "summary": "美议员称黄仁勋承认部分芯片流向中国 卢比奥强调国安追责 &nbsp;&nbsp; DW.com",
-        "url": "https://news.google.com/rss/articles/CBMirAJBVV95cUxOVkNTRTNLQ2dCdHdWSU45YTA1d2NZNWxkdUpQZmdZVEJjOTE2QUVSeUNHeTgwM1IwUkVSckFud2ZocHZGYWlNYjZoQnYyM2NwV2Z2bGdQYW5mTmprb3BFVElkRjBReGs1X0NNMkR5ZXBoS1pydW0zZkhQdHV3S1kxb0xZdEwxZzNDNG1KekhWSldqbEZuQ2RSTGE2dzIwbTVmcXhBanFKbE1HZ2dFRDJqN25DWGxLOFhlRjFMMnhLbWFCbzZZMGFFWnlvLXpqU3h0eGg5UlFEc1FXR2FYVTBNOXF0WkR6TFAtd2RCNnQyakptWFozbW9nU1JjMVJmVVIyNUJZcEhVTEhkcGVGOU94TEFyeXQycDd2bXRxT3hBVklTbzg3eVVpekR4SHHSAawCQVVfeXFMT0Y2Q0hFbUpGNi1aanIzM2hEUWVZdUFJa244VUF2NHpFQkw4ZzA4Qko4SnBXX01wQnQ2TkZmdUtqRlBxamUxZng0dHFwMG1oNFkwMDRGVjB5Z3ZYVnJHLUVDbl9jVkI0SDc2VTdWdGtFQldidnd0OTBsMTMxNkRzbjBNWHMyQnpsRkdIRmN2TTZqT0szM2RVWXVvaVd2SEstM08xSXNhRzRqaUdiNy1udkRRSWhiUWloRUhoMkRacDRiZXJLWW16Tk1za0xpb3ZlSFM2WXJWaGxmSTNyZlEwOTVwem9Fa3lvaVdPTUpHSUZvSjhiT2pKMTJYbksyRnNNQnpmb3cxdDBaaEdMWkN4VnFIZ0ZocFV0dWt3LUhucm01ME1TWEtfUldvSXYy?oc=5",
+        "title": "持续擦亮种业这张“芯片”（记者手记） - 人民日报",
+        "summary": "持续擦亮种业这张“芯片”（记者手记） &nbsp;&nbsp; 人民日报",
+        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9UOUxDNkFPS2c2cTQzR2VsYkdqT3hJeEZNZ1dmVkJ1NkRVWTR1S2E0QnhTUEhjbDFZd1Z4alZRcjZpaU5ucmFibmJJNmNVc1RidzhzYktaSFZkU0tLWWNWSEJETU95ZVZCUUs0Qk1aUGlObTVCSzl5b2NvMVB6WkU?oc=5",
         "source": "Google News 科技发展",
-        "published": "Thu, 03 Dec 2026 09:36:48 GMT",
+        "published": "Fri, 04 Dec 2026 06:25:27 GMT",
         "category": "tech"
       },
       {
-        "title": "关于2027年度西藏自治区中央引导地方科技发展资金拟立项目的",
-        "summary": "关于2027年度西藏自治区中央引导地方科技发展资金拟立项目的公示 &nbsp;&nbsp; 西藏自治区科学技术厅",
-        "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9vTDdCcy1yS3VBY2o5eDhDRXRVcGRnVHVOb1RhdlpPSGVucTdoUDMwNURXdWVHWGlmVkdEQi1oRnR6TFZQaWppelJqRVVaZ0tBelZBZkg3REhCeVlqUTl5WUw1SFlOT2Q3RWhLX3oxdzluZVVlSVhYb2p5QQ?oc=5",
+        "title": "黄仁勋公开听证 美两党议员严词质疑辉达危害国安 - DW.c",
+        "summary": "黄仁勋公开听证 美两党议员严词质疑辉达危害国安 &nbsp;&nbsp; DW.com",
+        "url": "https://news.google.com/rss/articles/CBMixgJBVV95cUxOZ0dwaXpMdjlCc2tWSkhiQ2oyRS1lY0VBeWNvSnRmTlpIUDVoNEVFWmIyT0hrcjI4N1o0TV9jMG9CMXg2UUM5OHc0TmpyX0phT2pZUUpFZkRtd0RRa0tIdGNFVF83ZFp4Q2JsdTZ3c1FnbkUwSmg2Mk1WNkVnOTJyUGVXbXdtaXdrZGhsZnowWjdkQk5maVlPQXY0MVZOZXlway1JX1hPWEI0VFhJSWJQRzF2TGQ5MER2SjJPS29yYkl4WjViTXBCaEdlMEdmczVHbEVBNkFScGFNYldQcF9jRHI1bGN6MFN1VDh5b0xOcTRPZW12SXBtTjM5d0wyM2VIZ09uVFluTlEzZFZ0T1NlR3FGbHRGd3lBc19OekFwVFUzQU00VkdBRjdvQVRNdjVDTGhBbGZmNWNfZXEtOFhjN2kzTWFFQdIBxgJBVV95cUxOZ0dwaXpMdjlCc2tWSkhiQ2oyRS1lY0VBeWNvSnRmTlpIUDVoNEVFWmIyT0hrcjI4N1o0TV9jMG9CMXg2UUM5OHc0TmpyX0phT2pZUUpFZkRtd0RRa0tIdGNFVF83ZFp4Q2JsdTZ3c1FnbkUwSmg2Mk1WNkVnOTJyUGVXbXdtaXdrZGhsZnowWjdkQk5maVlPQXY0MVZOZXlway1JX1hPWEI0VFhJSWJQRzF2TGQ5MER2SjJPS29yYkl4WjViTXBCaEdlMEdmczVHbEVBNkFScGFNYldQcF9jRHI1bGN6MFN1VDh5b0xOcTRPZW12SXBtTjM5d0wyM2VIZ09uVFluTlEzZFZ0T1NlR3FGbHRGd3lBc19OekFwVFUzQU00VkdBRjdvQVRNdjVDTGhBbGZmNWNfZXEtOFhjN2kzTWFFQQ?oc=5",
         "source": "Google News 科技发展",
-        "published": "Thu, 03 Dec 2026 09:32:40 GMT",
+        "published": "Fri, 04 Dec 2026 07:13:03 GMT",
         "category": "tech"
       }
     ],
@@ -76,51 +76,51 @@
   },
   "items": [
     {
-      "title": "Thermodynamic uncertainty rela",
-      "summary": "We derive thermodynamic uncertainty relations for a chiral quantum machine with ",
-      "url": "https://arxiv.org/abs/2612.04346v1",
+      "title": "Polaron quantum Zeno effect an",
+      "summary": "Electron-phonon interactions govern phenomena in quantum matter, ranging from po",
+      "url": "https://arxiv.org/abs/2612.06317v1",
       "source": "arXiv 量子物理",
-      "published": "2026-12-02T18:58:18Z",
+      "published": "2026-12-03T18:59:48Z",
       "category": "physics"
     },
     {
-      "title": "Flavor-incoherent Luttinger li",
-      "summary": "Long-standing results in quantum field theory imply that local measurements cann",
-      "url": "https://arxiv.org/abs/2612.04345v1",
+      "title": "Low-entanglement tensor-networ",
+      "summary": "We treat the simulation of a quantum reservoir by matrix product density operato",
+      "url": "https://arxiv.org/abs/2612.06309v1",
       "source": "arXiv 量子物理",
-      "published": "2026-12-02T18:57:23Z",
+      "published": "2026-12-03T18:59:09Z",
       "category": "physics"
     },
     {
-      "title": "多国学者聚港研讨人机共生时代AI全球治理 - 国务院港澳事务",
-      "summary": "多国学者聚港研讨人机共生时代AI全球治理 &nbsp;&nbsp; 国务院港澳事务办公室",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBWblBlU0sxVHZldFFMSUVhTDVnTEp6MEVNbVo3RjRXOE84dFRtaVRwZFdXZEpFMnJabjNjaE1tZUVPQ2pRUVNjRzNET19BTnY3Uks2QkhDVFhuV2lwdUhZU3g0VVowUTNra2lveVVDMkNpcmNJQzZVdUZn?oc=5",
+      "title": "大湾区首个“人工智能＋人力资源服务”专项赛在穗收官 - 粤港",
+      "summary": "大湾区首个“人工智能＋人力资源服务”专项赛在穗收官 &nbsp;&nbsp; 粤港澳大湾区门户网",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE02MjhIdHZaa0tncjJnMjFYZFlEcFB1V2J3czl4Sl9QeTlkenp2N01tbHg4Zi1QQTRlRHVKM0JjTExUV0NuVjNvcXNEWU1vLXpfRk5FRE1vVHpnTGp2N3hNSVpsODhpbU4wQnpWQkxKMkQ0bk0?oc=5",
       "source": "Google News 人工智能",
-      "published": "Thu, 03 Dec 2026 10:45:02 GMT",
+      "published": "Fri, 04 Dec 2026 09:49:12 GMT",
       "category": "ai"
     },
     {
-      "title": "拟服务超2万家，人工智能赋能中小企业全国行启动 - 求是",
-      "summary": "拟服务超2万家，人工智能赋能中小企业全国行启动 &nbsp;&nbsp; 求是",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5VWGhHYm1RbnBlaHViNnBLemtGek1SeGdLOFBVckZPbG5wQ0NDNzZDaDRaZDRqaU42d25HYnZwbmFHYnZlSm1hS3hVMVJubUFmWWZuSlR6bjVyanlPWDBZZFpaay1OeHppdUE1TmdYcV9ySUFEdmE4TlVTSEE?oc=5",
+      "title": "欧洲人工智能想突围，不能只啃规则老本（环球走笔） - 人民日",
+      "summary": "欧洲人工智能想突围，不能只啃规则老本（环球走笔） &nbsp;&nbsp; 人民日报",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFA0WTJJVVBsZnEwbzh0NS04X25rUk5ROEhUS2diSUo4T0Y0am04TUt1bEZJMENSRzdyVTVEbXk5QUp6c2F0Y0pZa1FObzRxQ0VPVXh3LXJMN2EtSmNTUXp6cWtGY0VIYjZ4MEdmdDRQMDZUQzVpMlV2R0l1ZXZYTVE?oc=5",
       "source": "Google News 人工智能",
-      "published": "Thu, 03 Dec 2026 08:00:01 GMT",
+      "published": "Fri, 04 Dec 2026 06:25:30 GMT",
       "category": "ai"
     },
     {
-      "title": "美议员称黄仁勋承认部分芯片流向中国 卢比奥强调国安追责 - ",
-      "summary": "美议员称黄仁勋承认部分芯片流向中国 卢比奥强调国安追责 &nbsp;&nbsp; DW.com",
-      "url": "https://news.google.com/rss/articles/CBMirAJBVV95cUxOVkNTRTNLQ2dCdHdWSU45YTA1d2NZNWxkdUpQZmdZVEJjOTE2QUVSeUNHeTgwM1IwUkVSckFud2ZocHZGYWlNYjZoQnYyM2NwV2Z2bGdQYW5mTmprb3BFVElkRjBReGs1X0NNMkR5ZXBoS1pydW0zZkhQdHV3S1kxb0xZdEwxZzNDNG1KekhWSldqbEZuQ2RSTGE2dzIwbTVmcXhBanFKbE1HZ2dFRDJqN25DWGxLOFhlRjFMMnhLbWFCbzZZMGFFWnlvLXpqU3h0eGg5UlFEc1FXR2FYVTBNOXF0WkR6TFAtd2RCNnQyakptWFozbW9nU1JjMVJmVVIyNUJZcEhVTEhkcGVGOU94TEFyeXQycDd2bXRxT3hBVklTbzg3eVVpekR4SHHSAawCQVVfeXFMT0Y2Q0hFbUpGNi1aanIzM2hEUWVZdUFJa244VUF2NHpFQkw4ZzA4Qko4SnBXX01wQnQ2TkZmdUtqRlBxamUxZng0dHFwMG1oNFkwMDRGVjB5Z3ZYVnJHLUVDbl9jVkI0SDc2VTdWdGtFQldidnd0OTBsMTMxNkRzbjBNWHMyQnpsRkdIRmN2TTZqT0szM2RVWXVvaVd2SEstM08xSXNhRzRqaUdiNy1udkRRSWhiUWloRUhoMkRacDRiZXJLWW16Tk1za0xpb3ZlSFM2WXJWaGxmSTNyZlEwOTVwem9Fa3lvaVdPTUpHSUZvSjhiT2pKMTJYbksyRnNNQnpmb3cxdDBaaEdMWkN4VnFIZ0ZocFV0dWt3LUhucm01ME1TWEtfUldvSXYy?oc=5",
+      "title": "持续擦亮种业这张“芯片”（记者手记） - 人民日报",
+      "summary": "持续擦亮种业这张“芯片”（记者手记） &nbsp;&nbsp; 人民日报",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9UOUxDNkFPS2c2cTQzR2VsYkdqT3hJeEZNZ1dmVkJ1NkRVWTR1S2E0QnhTUEhjbDFZd1Z4alZRcjZpaU5ucmFibmJJNmNVc1RidzhzYktaSFZkU0tLWWNWSEJETU95ZVZCUUs0Qk1aUGlObTVCSzl5b2NvMVB6WkU?oc=5",
       "source": "Google News 科技发展",
-      "published": "Thu, 03 Dec 2026 09:36:48 GMT",
+      "published": "Fri, 04 Dec 2026 06:25:27 GMT",
       "category": "tech"
     },
     {
-      "title": "关于2027年度西藏自治区中央引导地方科技发展资金拟立项目的",
-      "summary": "关于2027年度西藏自治区中央引导地方科技发展资金拟立项目的公示 &nbsp;&nbsp; 西藏自治区科学技术厅",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9vTDdCcy1yS3VBY2o5eDhDRXRVcGRnVHVOb1RhdlpPSGVucTdoUDMwNURXdWVHWGlmVkdEQi1oRnR6TFZQaWppelJqRVVaZ0tBelZBZkg3REhCeVlqUTl5WUw1SFlOT2Q3RWhLX3oxdzluZVVlSVhYb2p5QQ?oc=5",
+      "title": "黄仁勋公开听证 美两党议员严词质疑辉达危害国安 - DW.c",
+      "summary": "黄仁勋公开听证 美两党议员严词质疑辉达危害国安 &nbsp;&nbsp; DW.com",
+      "url": "https://news.google.com/rss/articles/CBMixgJBVV95cUxOZ0dwaXpMdjlCc2tWSkhiQ2oyRS1lY0VBeWNvSnRmTlpIUDVoNEVFWmIyT0hrcjI4N1o0TV9jMG9CMXg2UUM5OHc0TmpyX0phT2pZUUpFZkRtd0RRa0tIdGNFVF83ZFp4Q2JsdTZ3c1FnbkUwSmg2Mk1WNkVnOTJyUGVXbXdtaXdrZGhsZnowWjdkQk5maVlPQXY0MVZOZXlway1JX1hPWEI0VFhJSWJQRzF2TGQ5MER2SjJPS29yYkl4WjViTXBCaEdlMEdmczVHbEVBNkFScGFNYldQcF9jRHI1bGN6MFN1VDh5b0xOcTRPZW12SXBtTjM5d0wyM2VIZ09uVFluTlEzZFZ0T1NlR3FGbHRGd3lBc19OekFwVFUzQU00VkdBRjdvQVRNdjVDTGhBbGZmNWNfZXEtOFhjN2kzTWFFQdIBxgJBVV95cUxOZ0dwaXpMdjlCc2tWSkhiQ2oyRS1lY0VBeWNvSnRmTlpIUDVoNEVFWmIyT0hrcjI4N1o0TV9jMG9CMXg2UUM5OHc0TmpyX0phT2pZUUpFZkRtd0RRa0tIdGNFVF83ZFp4Q2JsdTZ3c1FnbkUwSmg2Mk1WNkVnOTJyUGVXbXdtaXdrZGhsZnowWjdkQk5maVlPQXY0MVZOZXlway1JX1hPWEI0VFhJSWJQRzF2TGQ5MER2SjJPS29yYkl4WjViTXBCaEdlMEdmczVHbEVBNkFScGFNYldQcF9jRHI1bGN6MFN1VDh5b0xOcTRPZW12SXBtTjM5d0wyM2VIZ09uVFluTlEzZFZ0T1NlR3FGbHRGd3lBc19OekFwVFUzQU00VkdBRjdvQVRNdjVDTGhBbGZmNWNfZXEtOFhjN2kzTWFFQQ?oc=5",
       "source": "Google News 科技发展",
-      "published": "Thu, 03 Dec 2026 09:32:40 GMT",
+      "published": "Fri, 04 Dec 2026 07:13:03 GMT",
       "category": "tech"
     },
     {
