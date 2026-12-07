@@ -1,57 +1,57 @@
 {
-  "updated_at": "2026-12-06T04:19:57.495618+00:00",
+  "updated_at": "2026-12-07T04:41:56.967279+00:00",
   "categories": {
     "physics": [
       {
-        "title": "Polaron quantum Zeno effect an",
-        "summary": "Electron-phonon interactions govern phenomena in quantum matter, ranging from po",
-        "url": "https://arxiv.org/abs/2612.06317v1",
+        "title": "On tunneling of electrons betw",
+        "summary": "The potential distribution acting on an electron moving between the two edges of",
+        "url": "https://arxiv.org/abs/2612.07523v1",
         "source": "arXiv 量子物理",
-        "published": "2026-12-03T18:59:48Z",
+        "published": "2026-12-04T14:06:52Z",
         "category": "physics"
       },
       {
-        "title": "Low-entanglement tensor-networ",
-        "summary": "We treat the simulation of a quantum reservoir by matrix product density operato",
-        "url": "https://arxiv.org/abs/2612.06309v1",
+        "title": "Fejér-Averaged Operator Fourie",
+        "summary": "Engineering effective Hamiltonians is central to quantum information processing ",
+        "url": "https://arxiv.org/abs/2612.07518v1",
         "source": "arXiv 量子物理",
-        "published": "2026-12-03T18:59:09Z",
+        "published": "2026-12-04T14:02:59Z",
         "category": "physics"
       }
     ],
     "ai": [
       {
-        "title": "红熊AI董勇刚：让AI拥有记忆，助力智能经济加速落地 - 新",
-        "summary": "红熊AI董勇刚：让AI拥有记忆，助力智能经济加速落地 &nbsp;&nbsp; 新华网",
-        "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFAyOEJqOTJfbkEwUnZpUGdlWFdYWUc0cjRUYndtMFhjbUdXbTl6cGxaVjhENnZfN3ZJekczc3g1NzFYU2gyTlRXSGhOX1VTZHhqZ2RXSjFkZlUwQVZTTEtSd25iRUVTUWxKMUNCamRodDdTM1Fob21sSVFUVTU?oc=5",
+        "title": "2026大湾区（官洲）医学人工智能大会暨金域医学大数据与人工",
+        "summary": "2026大湾区（官洲）医学人工智能大会暨金域医学大数据与人工智能生态大会召开 &nbsp;&nbsp; 广州市人民政府",
+        "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1aUlZIOGZudm5UckplTnNlbUpGRFJwUzFwQnZkRU80MXVCdjlCNEQ1T1NDemRNaHltTmQ0ZWVmY0lGVFNXR002QTdqUGxsTGlDcDVXWW5NY0Z5aHdJaHBsRWoxWE5RT1VlVWhlOHhNT0p2djNl?oc=5",
         "source": "Google News 人工智能",
-        "published": "Sun, 06 Dec 2026 02:02:26 GMT",
+        "published": "Mon, 07 Dec 2026 01:50:10 GMT",
         "category": "ai"
       },
       {
-        "title": "大模型后训练：AReno 训推一体架构设计｜AICon 北京",
-        "summary": "大模型后训练：AReno 训推一体架构设计｜AICon 北京 &nbsp;&nbsp; InfoQ.cn",
-        "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1mMEJ2M2FJb3FrRU5rX3UtVmxzbF9zZnRYSW9Gcm91d3hCRW1hVVpRVUtZUEhNMC1zQ1pEOTlYX19mYzlZeVVzYWFMQWUzVDdjSjZITDBkWGVFMUxRaEE?oc=5",
+        "title": "【青年报·青春上海】人工智能时代，大学如何打造“未来课堂”？",
+        "summary": "【青年报·青春上海】人工智能时代，大学如何打造“未来课堂”？ &nbsp;&nbsp; 同济大学新闻网",
+        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE0wMHJBd2NsMmpiMFVobGI3SEtsRHgxdm5IT2tBanQ1SkU2V2J1VHZHNGFtRVJMSXBBcHVXRGhva3pkV3g0STU3VTh0VGRRQ1lOMXRBb0R0ZVRWZw?oc=5",
         "source": "Google News 人工智能",
-        "published": "Sun, 06 Dec 2026 01:59:54 GMT",
+        "published": "Mon, 07 Dec 2026 03:56:19 GMT",
         "category": "ai"
       }
     ],
     "tech": [
       {
-        "title": "要闻分析 - 英伟达重查台湾出货 AI芯片合规风波牵动台湾供",
-        "summary": "要闻分析 - 英伟达重查台湾出货 AI芯片合规风波牵动台湾供应链 &nbsp;&nbsp; RFI",
-        "url": "https://news.google.com/rss/articles/CBMitANBVV95cUxQN3A1ZERCaWZaamlYMV8wbFpXbzJpYTMtT0dsTGtLNVZXVC1wSlZPaW9GeDZuci1taWMwMHdpaXJDdEpndlIyV3hGVnpLTnZhMkk5Umo1NktDWHdJYnFXWUgtRVJVU05jUEFLYkh5NFcwclppUmNiTmZfM3VYZ2lVaDFHRmlpUmY5d0JqVG5scUNXdzlxT2VvQnl1Qmx6dVpreEp3WkxqZkd5M1Y1XzIwVGRCbkxEbFBheFBBLUpMaGx2WmhwSU51cUd2UHlZb0VVTTFxcHFFQ1dxbWN0Q3Z4bUhzbGl0Z0ExbWUwMFBvUlB3VW8tOEZNWW5RSGJjWTZ5dTgzbW1OUElMekJQZWRsM2NzWHg2SkwzMnFTdFFwTzM4R0FnUF90TF9qbjhuRDNsNmQ5NzlkLVliU3VFTWNhdTFibzJrV0c1VXZjU3pQUFJhTm9HRVZOSTlhWUp6ZUJDa1U5MTRpRmRiYnczRlU5RnZjSU1KbkttaDd6LUVVS1p6THhiQk02NWJFNUN0OFpsNkUxSV9LRUJrYjZ0NE1meVVNUFBnSkZ5UWEyT2d6a3VuYUpn?oc=5",
+        "title": "南方基金旗下新能源ETF南方(516160)跟踪标的指数中证",
+        "summary": "南方基金旗下新能源ETF南方(516160)跟踪标的指数中证新能源指数(399808.SZ) 前一交易日下跌3.88% &nbsp;&nbsp; 财联社",
+        "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9tM2swSlZyVGpnc2ItSGQ2Wi01OVNRZUdZTU9rMERIX0JsUU9SaGotcDJrVjBPYk85WERQUmJLT0h1SmFCQXdVSQ?oc=5",
         "source": "Google News 科技发展",
-        "published": "Sat, 05 Dec 2026 22:30:42 GMT",
+        "published": "Mon, 07 Dec 2026 03:07:50 GMT",
         "category": "tech"
       },
       {
-        "title": "飞腾芯片提供核心算力支撑 - 天津日报",
-        "summary": "飞腾芯片提供核心算力支撑 &nbsp;&nbsp; 天津日报",
-        "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQWHpVQlpleXREVlhXMHJ1ZEgzOGhEdWI3SGNvOUhITklsUzRTUUZKaEJXb0N4SUV1UTVRYTNRY1JlY3U0YmpjcndtS2Z5alJfWFBaMFBGLVRyQ1BlWXp4OTZsaW1pU19VeGdVbkhGaHNsRXlxbENnVXJYbnpQNEotQVVn?oc=5",
+        "title": "算力芯片，迎来拐点! - 信息化观察网",
+        "summary": "算力芯片，迎来拐点! &nbsp;&nbsp; 信息化观察网",
+        "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE4yeTBqV3doWXh0SzE5YkI5ako1amktQm5yUHlJR2dMS1NPTFU4aDFUNHhqNzZYZjluRTNWeWRXYVpwMFl6T2F1V3FOZ0gyUGhwYjV3c0wtaDkwLTdlSHJ5dg?oc=5",
         "source": "Google News 科技发展",
-        "published": "Sat, 05 Dec 2026 21:43:07 GMT",
+        "published": "Mon, 07 Dec 2026 01:40:00 GMT",
         "category": "tech"
       }
     ],
@@ -76,51 +76,51 @@
   },
   "items": [
     {
-      "title": "Polaron quantum Zeno effect an",
-      "summary": "Electron-phonon interactions govern phenomena in quantum matter, ranging from po",
-      "url": "https://arxiv.org/abs/2612.06317v1",
+      "title": "On tunneling of electrons betw",
+      "summary": "The potential distribution acting on an electron moving between the two edges of",
+      "url": "https://arxiv.org/abs/2612.07523v1",
       "source": "arXiv 量子物理",
-      "published": "2026-12-03T18:59:48Z",
+      "published": "2026-12-04T14:06:52Z",
       "category": "physics"
     },
     {
-      "title": "Low-entanglement tensor-networ",
-      "summary": "We treat the simulation of a quantum reservoir by matrix product density operato",
-      "url": "https://arxiv.org/abs/2612.06309v1",
+      "title": "Fejér-Averaged Operator Fourie",
+      "summary": "Engineering effective Hamiltonians is central to quantum information processing ",
+      "url": "https://arxiv.org/abs/2612.07518v1",
       "source": "arXiv 量子物理",
-      "published": "2026-12-03T18:59:09Z",
+      "published": "2026-12-04T14:02:59Z",
       "category": "physics"
     },
     {
-      "title": "红熊AI董勇刚：让AI拥有记忆，助力智能经济加速落地 - 新",
-      "summary": "红熊AI董勇刚：让AI拥有记忆，助力智能经济加速落地 &nbsp;&nbsp; 新华网",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFAyOEJqOTJfbkEwUnZpUGdlWFdYWUc0cjRUYndtMFhjbUdXbTl6cGxaVjhENnZfN3ZJekczc3g1NzFYU2gyTlRXSGhOX1VTZHhqZ2RXSjFkZlUwQVZTTEtSd25iRUVTUWxKMUNCamRodDdTM1Fob21sSVFUVTU?oc=5",
+      "title": "2026大湾区（官洲）医学人工智能大会暨金域医学大数据与人工",
+      "summary": "2026大湾区（官洲）医学人工智能大会暨金域医学大数据与人工智能生态大会召开 &nbsp;&nbsp; 广州市人民政府",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1aUlZIOGZudm5UckplTnNlbUpGRFJwUzFwQnZkRU80MXVCdjlCNEQ1T1NDemRNaHltTmQ0ZWVmY0lGVFNXR002QTdqUGxsTGlDcDVXWW5NY0Z5aHdJaHBsRWoxWE5RT1VlVWhlOHhNT0p2djNl?oc=5",
       "source": "Google News 人工智能",
-      "published": "Sun, 06 Dec 2026 02:02:26 GMT",
+      "published": "Mon, 07 Dec 2026 01:50:10 GMT",
       "category": "ai"
     },
     {
-      "title": "大模型后训练：AReno 训推一体架构设计｜AICon 北京",
-      "summary": "大模型后训练：AReno 训推一体架构设计｜AICon 北京 &nbsp;&nbsp; InfoQ.cn",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1mMEJ2M2FJb3FrRU5rX3UtVmxzbF9zZnRYSW9Gcm91d3hCRW1hVVpRVUtZUEhNMC1zQ1pEOTlYX19mYzlZeVVzYWFMQWUzVDdjSjZITDBkWGVFMUxRaEE?oc=5",
+      "title": "【青年报·青春上海】人工智能时代，大学如何打造“未来课堂”？",
+      "summary": "【青年报·青春上海】人工智能时代，大学如何打造“未来课堂”？ &nbsp;&nbsp; 同济大学新闻网",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE0wMHJBd2NsMmpiMFVobGI3SEtsRHgxdm5IT2tBanQ1SkU2V2J1VHZHNGFtRVJMSXBBcHVXRGhva3pkV3g0STU3VTh0VGRRQ1lOMXRBb0R0ZVRWZw?oc=5",
       "source": "Google News 人工智能",
-      "published": "Sun, 06 Dec 2026 01:59:54 GMT",
+      "published": "Mon, 07 Dec 2026 03:56:19 GMT",
       "category": "ai"
     },
     {
-      "title": "要闻分析 - 英伟达重查台湾出货 AI芯片合规风波牵动台湾供",
-      "summary": "要闻分析 - 英伟达重查台湾出货 AI芯片合规风波牵动台湾供应链 &nbsp;&nbsp; RFI",
-      "url": "https://news.google.com/rss/articles/CBMitANBVV95cUxQN3A1ZERCaWZaamlYMV8wbFpXbzJpYTMtT0dsTGtLNVZXVC1wSlZPaW9GeDZuci1taWMwMHdpaXJDdEpndlIyV3hGVnpLTnZhMkk5Umo1NktDWHdJYnFXWUgtRVJVU05jUEFLYkh5NFcwclppUmNiTmZfM3VYZ2lVaDFHRmlpUmY5d0JqVG5scUNXdzlxT2VvQnl1Qmx6dVpreEp3WkxqZkd5M1Y1XzIwVGRCbkxEbFBheFBBLUpMaGx2WmhwSU51cUd2UHlZb0VVTTFxcHFFQ1dxbWN0Q3Z4bUhzbGl0Z0ExbWUwMFBvUlB3VW8tOEZNWW5RSGJjWTZ5dTgzbW1OUElMekJQZWRsM2NzWHg2SkwzMnFTdFFwTzM4R0FnUF90TF9qbjhuRDNsNmQ5NzlkLVliU3VFTWNhdTFibzJrV0c1VXZjU3pQUFJhTm9HRVZOSTlhWUp6ZUJDa1U5MTRpRmRiYnczRlU5RnZjSU1KbkttaDd6LUVVS1p6THhiQk02NWJFNUN0OFpsNkUxSV9LRUJrYjZ0NE1meVVNUFBnSkZ5UWEyT2d6a3VuYUpn?oc=5",
+      "title": "南方基金旗下新能源ETF南方(516160)跟踪标的指数中证",
+      "summary": "南方基金旗下新能源ETF南方(516160)跟踪标的指数中证新能源指数(399808.SZ) 前一交易日下跌3.88% &nbsp;&nbsp; 财联社",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9tM2swSlZyVGpnc2ItSGQ2Wi01OVNRZUdZTU9rMERIX0JsUU9SaGotcDJrVjBPYk85WERQUmJLT0h1SmFCQXdVSQ?oc=5",
       "source": "Google News 科技发展",
-      "published": "Sat, 05 Dec 2026 22:30:42 GMT",
+      "published": "Mon, 07 Dec 2026 03:07:50 GMT",
       "category": "tech"
     },
     {
-      "title": "飞腾芯片提供核心算力支撑 - 天津日报",
-      "summary": "飞腾芯片提供核心算力支撑 &nbsp;&nbsp; 天津日报",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQWHpVQlpleXREVlhXMHJ1ZEgzOGhEdWI3SGNvOUhITklsUzRTUUZKaEJXb0N4SUV1UTVRYTNRY1JlY3U0YmpjcndtS2Z5alJfWFBaMFBGLVRyQ1BlWXp4OTZsaW1pU19VeGdVbkhGaHNsRXlxbENnVXJYbnpQNEotQVVn?oc=5",
+      "title": "算力芯片，迎来拐点! - 信息化观察网",
+      "summary": "算力芯片，迎来拐点! &nbsp;&nbsp; 信息化观察网",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE4yeTBqV3doWXh0SzE5YkI5ako1amktQm5yUHlJR2dMS1NPTFU4aDFUNHhqNzZYZjluRTNWeWRXYVpwMFl6T2F1V3FOZ0gyUGhwYjV3c0wtaDkwLTdlSHJ5dg?oc=5",
       "source": "Google News 科技发展",
-      "published": "Sat, 05 Dec 2026 21:43:07 GMT",
+      "published": "Mon, 07 Dec 2026 01:40:00 GMT",
       "category": "tech"
     },
     {
