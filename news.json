@@ -1,61 +1,69 @@
 {
-  "updated_at": "2026-12-08T08:38:42.927298+00:00",
+  "updated_at": "2026-12-09T07:59:58.914887+00:00",
   "categories": {
     "physics": [
       {
-        "title": "Theory of finite-mirror effect",
-        "summary": "Precision experiments with atoms, molecules, and nanoparticles in optical caviti",
-        "url": "https://arxiv.org/abs/2612.11550v1",
+        "title": "Quantum attacks on elliptic cu",
+        "summary": "Shor's algorithm for the discrete logarithm problem splits into a pre-key phase,",
+        "url": "https://arxiv.org/abs/2612.13694v1",
         "source": "arXiv 量子物理",
-        "published": "2026-12-07T17:34:27Z",
+        "published": "2026-12-08T18:59:23Z",
         "category": "physics"
       },
       {
-        "title": "Ultra-high-rate qLDPC codes wi",
-        "summary": "Quantum error correction can enable reliable quantum computation, but its physic",
-        "url": "https://arxiv.org/abs/2612.11514v1",
+        "title": "Belief Propagation for Tensor ",
+        "summary": "Belief propagation (BP), long a workhorse of statistical inference and error cor",
+        "url": "https://arxiv.org/abs/2612.13693v1",
         "source": "arXiv 量子物理",
-        "published": "2026-12-07T17:11:07Z",
+        "published": "2026-12-08T18:59:02Z",
         "category": "physics"
       }
     ],
     "ai": [
       {
-        "title": "[AI+教育教学]AI赋能本科教育教学质量保障的交大探索与实",
-        "summary": "[AI+教育教学]AI赋能本科教育教学质量保障的交大探索与实践 &nbsp;&nbsp; 上海交通大学 新闻网",
-        "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBxa0FEU1ZVYkdnLWVHVzJsT2FYaHBxRVNMLVNFVHdzWXVPOEZRMU5CN3BJTU14eWNTdGJUbjJ4TTBHQ19pdjNSZ0FIOTU3VTZEOFgtc3I0RGFDcmZZWm9IYnRnTmZJaGUw?oc=5",
+        "title": "事关网络安全！特朗普AI工作组周三召开重磅会议 多行业领袖齐",
+        "summary": "事关网络安全！特朗普AI工作组周三召开重磅会议 多行业领袖齐聚 &nbsp;&nbsp; 财联社",
+        "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1aQjM0ZmQ4UVhGQ1FLRjRQZDloQVVIa0w1NXFaNmhneDhjVDBLWEMxODViTlhQQ28xSDNReDRWampBRXlWZDdGYQ?oc=5",
         "source": "Google News 人工智能",
-        "published": "Tue, 08 Dec 2026 06:27:03 GMT",
+        "published": "Wed, 09 Dec 2026 03:03:00 GMT",
         "category": "ai"
       },
       {
-        "title": "深圳市前海管理局关于2025年人工智能产业发展专项资金审核结",
-        "summary": "深圳市前海管理局关于2025年人工智能产业发展专项资金审核结果的公示 &nbsp;&nbsp; 深圳政府在线",
-        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE4tOVJYdTBGMEJHLXN6OTZ2R01kOENMcFdFelo0NE53ZGQ4eFAzc0ctMG1qLU9tY1VkLVlSSEdESGhheWFkYno1aVJVZFVMTGlIei10WHl1ZWMyQWZpa2pfZmNLd281WHpPejB6VVZNM1N5dnZpSGdN?oc=5",
+        "title": "全国首个！北京这个研究院为AI翻译装上“质量阀门” - 国际",
+        "summary": "全国首个！北京这个研究院为AI翻译装上“质量阀门” &nbsp;&nbsp; 国际科技创新中心",
+        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9kR0NldDM2RUtlREJqekVkb1lXNHdwUVl3ZGxhTkRmZzZ2a1BFdk1NUzlmandKa3IwOGVoNHVWakRtMS13TFNrNTNwZ0QwUzBxb1pBWXhyWVk3WjAySEJ4SmdXc04taWFWTGluYVZaVXE?oc=5",
         "source": "Google News 人工智能",
-        "published": "Tue, 08 Dec 2026 06:17:00 GMT",
+        "published": "Wed, 09 Dec 2026 03:06:11 GMT",
         "category": "ai"
       }
     ],
     "tech": [
       {
-        "title": "光伏板一眼望不到边，老油田“采”出新能源 - 中国科技网",
-        "summary": "光伏板一眼望不到边，老油田“采”出新能源 &nbsp;&nbsp; 中国科技网",
-        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB3bm1rTXUxT0VYY0tVcVpTWWM5bFdqMk9UXzIxbFJ1c3dRX2VITmdSTGtJMmZwSHl2ZzQ2c3NkakRab2pMWThxdm9YUlhiMHlqRXhiS0pjM0hFWTJnSmd6Qi1IdXYwRGRYUGJraDVsaXY?oc=5",
+        "title": "涉偷运 Nvidia 芯片到中国 美国起诉 Megaspee",
+        "summary": "涉偷运 Nvidia 芯片到中国 美国起诉 Megaspeed 关联人士 &nbsp;&nbsp; BBC",
+        "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9QaWhKWXFtWEdMM0Rtamx3SUpCaUstWTVwV09Rc2NsdHBvY1EwdTVoc29LLUUtOFd3X2c5UTBVRFVReHJoQXZHbVNnTW9RcE02U3JoaDBVU25sVjhzenA2bmtKemV4MmvSAWxBVV95cUxOQ3ZqbzhaSmhIUmF6THZiRmFLREhVdWlxMlNEMGRjV2RPZXhUeE91cmptQWtxbmIwRXNGaDJidzBJQzJOM2VSVDE3TmFoc3ZUYTJpTEZ3R0c5Z0J0dk50bXYzZll3THFCcFkxVEs?oc=5",
         "source": "Google News 科技发展",
-        "published": "Tue, 08 Dec 2026 07:38:39 GMT",
+        "published": "Wed, 09 Dec 2026 03:52:23 GMT",
         "category": "tech"
       },
       {
-        "title": "甘肃：推动新能源与新兴产业一体布局 - 国际新能源网",
-        "summary": "甘肃：推动新能源与新兴产业一体布局 &nbsp;&nbsp; 国际新能源网",
-        "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5LMmprNjJFam9sVXVyb29WMlB0VWhmX3dLMWFzLVhzNkpFWENGTDluSm44dFg5ZXB6TTNUdnprcVFPeFZfczZFd1lMUkdtM2dJUDNxTjhSQ21YNkNncE1jelIxYjJqVXhX?oc=5",
+        "title": "深耕Sub-1GHz射频芯片 华普微冲刺创业板 - 经济参考",
+        "summary": "深耕Sub-1GHz射频芯片 华普微冲刺创业板 &nbsp;&nbsp; 经济参考报",
+        "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOR1VFYWdPN3E0UTFtdzNVMGd0cUZfRThLdExZSlRIcjBjd3FVYXEtNVczTVRyWXBKaENqTFlvSlk3bUZJZFNTOHpyTHVwaF9LQnVzdGZBa0FQYnNKaUtMdDB0TWpDNnpPUkg5eXBJMEVlVjVFT2Q1Yi04dWVweVF3OQ?oc=5",
         "source": "Google News 科技发展",
-        "published": "Tue, 08 Dec 2026 08:23:50 GMT",
+        "published": "Wed, 09 Dec 2026 03:07:48 GMT",
         "category": "tech"
       }
     ],
     "github": [
+      {
+        "title": "Secure your repository in two ",
+        "summary": "Meet gh secure, a free command line extension that turns on the core security se",
+        "url": "https://blog.github.com/security/secure-your-repository-in-two-minutes-gh-secure/",
+        "source": "GitHub Blog",
+        "published": "Tue, 08 Dec 2026 20:06:26 +0000",
+        "category": "github"
+      },
       {
         "title": "Copilot Fusion: #1 among codin",
         "summary": "Copilot Fusion chooses the models, workflow, and reasoning effort for every turn",
@@ -63,65 +71,65 @@
         "source": "GitHub Blog",
         "published": "Mon, 07 Dec 2026 16:54:29 +0000",
         "category": "github"
-      },
-      {
-        "title": "How do you build securely when",
-        "summary": "AI writes more code, faster, but security still needs your judgment. See how Git",
-        "url": "https://blog.github.com/security/application-security/how-do-you-build-securely-when-ai-is-writing-more-of-the-code/",
-        "source": "GitHub Blog",
-        "published": "Wed, 02 Dec 2026 18:30:34 +0000",
-        "category": "github"
       }
     ]
   },
   "items": [
     {
-      "title": "Theory of finite-mirror effect",
-      "summary": "Precision experiments with atoms, molecules, and nanoparticles in optical caviti",
-      "url": "https://arxiv.org/abs/2612.11550v1",
+      "title": "Quantum attacks on elliptic cu",
+      "summary": "Shor's algorithm for the discrete logarithm problem splits into a pre-key phase,",
+      "url": "https://arxiv.org/abs/2612.13694v1",
       "source": "arXiv 量子物理",
-      "published": "2026-12-07T17:34:27Z",
+      "published": "2026-12-08T18:59:23Z",
       "category": "physics"
     },
     {
-      "title": "Ultra-high-rate qLDPC codes wi",
-      "summary": "Quantum error correction can enable reliable quantum computation, but its physic",
-      "url": "https://arxiv.org/abs/2612.11514v1",
+      "title": "Belief Propagation for Tensor ",
+      "summary": "Belief propagation (BP), long a workhorse of statistical inference and error cor",
+      "url": "https://arxiv.org/abs/2612.13693v1",
       "source": "arXiv 量子物理",
-      "published": "2026-12-07T17:11:07Z",
+      "published": "2026-12-08T18:59:02Z",
       "category": "physics"
     },
     {
-      "title": "[AI+教育教学]AI赋能本科教育教学质量保障的交大探索与实",
-      "summary": "[AI+教育教学]AI赋能本科教育教学质量保障的交大探索与实践 &nbsp;&nbsp; 上海交通大学 新闻网",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBxa0FEU1ZVYkdnLWVHVzJsT2FYaHBxRVNMLVNFVHdzWXVPOEZRMU5CN3BJTU14eWNTdGJUbjJ4TTBHQ19pdjNSZ0FIOTU3VTZEOFgtc3I0RGFDcmZZWm9IYnRnTmZJaGUw?oc=5",
+      "title": "事关网络安全！特朗普AI工作组周三召开重磅会议 多行业领袖齐",
+      "summary": "事关网络安全！特朗普AI工作组周三召开重磅会议 多行业领袖齐聚 &nbsp;&nbsp; 财联社",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1aQjM0ZmQ4UVhGQ1FLRjRQZDloQVVIa0w1NXFaNmhneDhjVDBLWEMxODViTlhQQ28xSDNReDRWampBRXlWZDdGYQ?oc=5",
       "source": "Google News 人工智能",
-      "published": "Tue, 08 Dec 2026 06:27:03 GMT",
+      "published": "Wed, 09 Dec 2026 03:03:00 GMT",
       "category": "ai"
     },
     {
-      "title": "深圳市前海管理局关于2025年人工智能产业发展专项资金审核结",
-      "summary": "深圳市前海管理局关于2025年人工智能产业发展专项资金审核结果的公示 &nbsp;&nbsp; 深圳政府在线",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE4tOVJYdTBGMEJHLXN6OTZ2R01kOENMcFdFelo0NE53ZGQ4eFAzc0ctMG1qLU9tY1VkLVlSSEdESGhheWFkYno1aVJVZFVMTGlIei10WHl1ZWMyQWZpa2pfZmNLd281WHpPejB6VVZNM1N5dnZpSGdN?oc=5",
+      "title": "全国首个！北京这个研究院为AI翻译装上“质量阀门” - 国际",
+      "summary": "全国首个！北京这个研究院为AI翻译装上“质量阀门” &nbsp;&nbsp; 国际科技创新中心",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9kR0NldDM2RUtlREJqekVkb1lXNHdwUVl3ZGxhTkRmZzZ2a1BFdk1NUzlmandKa3IwOGVoNHVWakRtMS13TFNrNTNwZ0QwUzBxb1pBWXhyWVk3WjAySEJ4SmdXc04taWFWTGluYVZaVXE?oc=5",
       "source": "Google News 人工智能",
-      "published": "Tue, 08 Dec 2026 06:17:00 GMT",
+      "published": "Wed, 09 Dec 2026 03:06:11 GMT",
       "category": "ai"
     },
     {
-      "title": "光伏板一眼望不到边，老油田“采”出新能源 - 中国科技网",
-      "summary": "光伏板一眼望不到边，老油田“采”出新能源 &nbsp;&nbsp; 中国科技网",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB3bm1rTXUxT0VYY0tVcVpTWWM5bFdqMk9UXzIxbFJ1c3dRX2VITmdSTGtJMmZwSHl2ZzQ2c3NkakRab2pMWThxdm9YUlhiMHlqRXhiS0pjM0hFWTJnSmd6Qi1IdXYwRGRYUGJraDVsaXY?oc=5",
+      "title": "涉偷运 Nvidia 芯片到中国 美国起诉 Megaspee",
+      "summary": "涉偷运 Nvidia 芯片到中国 美国起诉 Megaspeed 关联人士 &nbsp;&nbsp; BBC",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9QaWhKWXFtWEdMM0Rtamx3SUpCaUstWTVwV09Rc2NsdHBvY1EwdTVoc29LLUUtOFd3X2c5UTBVRFVReHJoQXZHbVNnTW9RcE02U3JoaDBVU25sVjhzenA2bmtKemV4MmvSAWxBVV95cUxOQ3ZqbzhaSmhIUmF6THZiRmFLREhVdWlxMlNEMGRjV2RPZXhUeE91cmptQWtxbmIwRXNGaDJidzBJQzJOM2VSVDE3TmFoc3ZUYTJpTEZ3R0c5Z0J0dk50bXYzZll3THFCcFkxVEs?oc=5",
       "source": "Google News 科技发展",
-      "published": "Tue, 08 Dec 2026 07:38:39 GMT",
+      "published": "Wed, 09 Dec 2026 03:52:23 GMT",
       "category": "tech"
     },
     {
-      "title": "甘肃：推动新能源与新兴产业一体布局 - 国际新能源网",
-      "summary": "甘肃：推动新能源与新兴产业一体布局 &nbsp;&nbsp; 国际新能源网",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5LMmprNjJFam9sVXVyb29WMlB0VWhmX3dLMWFzLVhzNkpFWENGTDluSm44dFg5ZXB6TTNUdnprcVFPeFZfczZFd1lMUkdtM2dJUDNxTjhSQ21YNkNncE1jelIxYjJqVXhX?oc=5",
+      "title": "深耕Sub-1GHz射频芯片 华普微冲刺创业板 - 经济参考",
+      "summary": "深耕Sub-1GHz射频芯片 华普微冲刺创业板 &nbsp;&nbsp; 经济参考报",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOR1VFYWdPN3E0UTFtdzNVMGd0cUZfRThLdExZSlRIcjBjd3FVYXEtNVczTVRyWXBKaENqTFlvSlk3bUZJZFNTOHpyTHVwaF9LQnVzdGZBa0FQYnNKaUtMdDB0TWpDNnpPUkg5eXBJMEVlVjVFT2Q1Yi04dWVweVF3OQ?oc=5",
       "source": "Google News 科技发展",
-      "published": "Tue, 08 Dec 2026 08:23:50 GMT",
+      "published": "Wed, 09 Dec 2026 03:07:48 GMT",
       "category": "tech"
+    },
+    {
+      "title": "Secure your repository in two ",
+      "summary": "Meet gh secure, a free command line extension that turns on the core security se",
+      "url": "https://blog.github.com/security/secure-your-repository-in-two-minutes-gh-secure/",
+      "source": "GitHub Blog",
+      "published": "Tue, 08 Dec 2026 20:06:26 +0000",
+      "category": "github"
     },
     {
       "title": "Copilot Fusion: #1 among codin",
@@ -129,14 +137,6 @@
       "url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
       "source": "GitHub Blog",
       "published": "Mon, 07 Dec 2026 16:54:29 +0000",
-      "category": "github"
-    },
-    {
-      "title": "How do you build securely when",
-      "summary": "AI writes more code, faster, but security still needs your judgment. See how Git",
-      "url": "https://blog.github.com/security/application-security/how-do-you-build-securely-when-ai-is-writing-more-of-the-code/",
-      "source": "GitHub Blog",
-      "published": "Wed, 02 Dec 2026 18:30:34 +0000",
       "category": "github"
     }
   ]
