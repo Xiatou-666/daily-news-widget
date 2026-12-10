@@ -1,142 +1,142 @@
 {
-  "updated_at": "2026-12-09T07:59:58.914887+00:00",
+  "updated_at": "2026-12-10T11:36:00.918101+00:00",
   "categories": {
     "physics": [
       {
-        "title": "Quantum attacks on elliptic cu",
-        "summary": "Shor's algorithm for the discrete logarithm problem splits into a pre-key phase,",
-        "url": "https://arxiv.org/abs/2612.13694v1",
+        "title": "How squeezing shapes the relat",
+        "summary": "Heat and spin currents are central to quantum thermodynamics and transport, but ",
+        "url": "https://arxiv.org/abs/2612.15480v1",
         "source": "arXiv 量子物理",
-        "published": "2026-12-08T18:59:23Z",
+        "published": "2026-12-09T18:56:49Z",
         "category": "physics"
       },
       {
-        "title": "Belief Propagation for Tensor ",
-        "summary": "Belief propagation (BP), long a workhorse of statistical inference and error cor",
-        "url": "https://arxiv.org/abs/2612.13693v1",
+        "title": "Listen to the vacuum: quantum ",
+        "summary": "Quantum field theory predicts that any two disjoint spatial regions are entangle",
+        "url": "https://arxiv.org/abs/2612.15457v1",
         "source": "arXiv 量子物理",
-        "published": "2026-12-08T18:59:02Z",
+        "published": "2026-12-09T18:47:15Z",
         "category": "physics"
       }
     ],
     "ai": [
       {
-        "title": "事关网络安全！特朗普AI工作组周三召开重磅会议 多行业领袖齐",
-        "summary": "事关网络安全！特朗普AI工作组周三召开重磅会议 多行业领袖齐聚 &nbsp;&nbsp; 财联社",
-        "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1aQjM0ZmQ4UVhGQ1FLRjRQZDloQVVIa0w1NXFaNmhneDhjVDBLWEMxODViTlhQQ28xSDNReDRWampBRXlWZDdGYQ?oc=5",
+        "title": "到2027年，AI将贯穿北京医疗卫生机构诊疗及运行管理全链条",
+        "summary": "到2027年，AI将贯穿北京医疗卫生机构诊疗及运行管理全链条 &nbsp;&nbsp; 国际科技创新中心",
+        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5aTmtDcE84eWV3MTRVVExxaXdKRVMtQnFyaGFpZWhlLVRwd2tfYnU0YXUtTmNaZEd6djNjcHVUajhmb2pLWGZueTVOZFZBWDNPSXVnb1VUOWlqenpEaTRJQjZRZUVMSEZlWUhyMXlwTm4?oc=5",
         "source": "Google News 人工智能",
-        "published": "Wed, 09 Dec 2026 03:03:00 GMT",
+        "published": "Thu, 10 Dec 2026 08:33:27 GMT",
         "category": "ai"
       },
       {
-        "title": "全国首个！北京这个研究院为AI翻译装上“质量阀门” - 国际",
-        "summary": "全国首个！北京这个研究院为AI翻译装上“质量阀门” &nbsp;&nbsp; 国际科技创新中心",
-        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9kR0NldDM2RUtlREJqekVkb1lXNHdwUVl3ZGxhTkRmZzZ2a1BFdk1NUzlmandKa3IwOGVoNHVWakRtMS13TFNrNTNwZ0QwUzBxb1pBWXhyWVk3WjAySEJ4SmdXc04taWFWTGluYVZaVXE?oc=5",
+        "title": "月访问量已超3亿次，AI办公谁在用？ - 中国科技网",
+        "summary": "月访问量已超3亿次，AI办公谁在用？ &nbsp;&nbsp; 中国科技网",
+        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1ZWTdaaVFZMkpMQ2tYY2RnZ1EyMHhTT3Iyd0kycF9HT1FhZmVuZzR3RDhWVWpzMnFUS0s5SFJYeWRBRmdhSUFVX215ZEdfbUYxcGc1aTU1ejVUZW5qMHNlRkdxWVBPZFBEXzNqTXl1UUk?oc=5",
         "source": "Google News 人工智能",
-        "published": "Wed, 09 Dec 2026 03:06:11 GMT",
+        "published": "Thu, 10 Dec 2026 07:45:05 GMT",
         "category": "ai"
       }
     ],
     "tech": [
       {
-        "title": "涉偷运 Nvidia 芯片到中国 美国起诉 Megaspee",
-        "summary": "涉偷运 Nvidia 芯片到中国 美国起诉 Megaspeed 关联人士 &nbsp;&nbsp; BBC",
-        "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9QaWhKWXFtWEdMM0Rtamx3SUpCaUstWTVwV09Rc2NsdHBvY1EwdTVoc29LLUUtOFd3X2c5UTBVRFVReHJoQXZHbVNnTW9RcE02U3JoaDBVU25sVjhzenA2bmtKemV4MmvSAWxBVV95cUxOQ3ZqbzhaSmhIUmF6THZiRmFLREhVdWlxMlNEMGRjV2RPZXhUeE91cmptQWtxbmIwRXNGaDJidzBJQzJOM2VSVDE3TmFoc3ZUYTJpTEZ3R0c5Z0J0dk50bXYzZll3THFCcFkxVEs?oc=5",
+        "title": "芯片巨头一家独吃：台积电Q3在晶圆代工市场份额增至74% -",
+        "summary": "芯片巨头一家独吃：台积电Q3在晶圆代工市场份额增至74% &nbsp;&nbsp; 财联社",
+        "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE8wT2JXcnpJanpxVm16dFpXeEh1N3V4MjhKeDFNUlBqQ1hGRDY4TzZNNVRac3BDQVdrd1RXVGVPeGloTGI0TTF0MQ?oc=5",
         "source": "Google News 科技发展",
-        "published": "Wed, 09 Dec 2026 03:52:23 GMT",
+        "published": "Thu, 10 Dec 2026 07:11:00 GMT",
         "category": "tech"
       },
       {
-        "title": "深耕Sub-1GHz射频芯片 华普微冲刺创业板 - 经济参考",
-        "summary": "深耕Sub-1GHz射频芯片 华普微冲刺创业板 &nbsp;&nbsp; 经济参考报",
-        "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOR1VFYWdPN3E0UTFtdzNVMGd0cUZfRThLdExZSlRIcjBjd3FVYXEtNVczTVRyWXBKaENqTFlvSlk3bUZJZFNTOHpyTHVwaF9LQnVzdGZBa0FQYnNKaUtMdDB0TWpDNnpPUkg5eXBJMEVlVjVFT2Q1Yi04dWVweVF3OQ?oc=5",
+        "title": "拉上英伟达、用上AI，日本芯片巨头要挑战台积电 - 观察者网",
+        "summary": "拉上英伟达、用上AI，日本芯片巨头要挑战台积电 &nbsp;&nbsp; 观察者网",
+        "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFAtZS01cFNQczZmcndXaV82SG9Pa0c1NnJrR1RqbmJCR2ZwMnBXOXUwNDlxWDdreVJ1SnJXQTFtS1R4dE10S3NWXzA2eGRybjVVTzN2NFdfazdrUlg2Q3NIdThjWU4?oc=5",
         "source": "Google News 科技发展",
-        "published": "Wed, 09 Dec 2026 03:07:48 GMT",
+        "published": "Thu, 10 Dec 2026 08:13:00 GMT",
         "category": "tech"
       }
     ],
     "github": [
       {
-        "title": "Secure your repository in two ",
-        "summary": "Meet gh secure, a free command line extension that turns on the core security se",
-        "url": "https://blog.github.com/security/secure-your-repository-in-two-minutes-gh-secure/",
+        "title": "GitHub availability report: No",
+        "summary": "In November, we experienced five incidents that resulted in degraded performance",
+        "url": "https://blog.github.com/news-insights/company-news/github-availability-report-november-2026/",
         "source": "GitHub Blog",
-        "published": "Tue, 08 Dec 2026 20:06:26 +0000",
+        "published": "Thu, 10 Dec 2026 01:36:41 +0000",
         "category": "github"
       },
       {
-        "title": "Copilot Fusion: #1 among codin",
-        "summary": "Copilot Fusion chooses the models, workflow, and reasoning effort for every turn",
-        "url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
+        "title": "Creative coding from algoraves",
+        "summary": "We sat down with computational artist and developer Char Stiles to discuss what ",
+        "url": "https://blog.github.com/ai-and-ml/generative-ai/podcast-from-algoraves-to-quantum-computing/",
         "source": "GitHub Blog",
-        "published": "Mon, 07 Dec 2026 16:54:29 +0000",
+        "published": "Wed, 09 Dec 2026 18:29:37 +0000",
         "category": "github"
       }
     ]
   },
   "items": [
     {
-      "title": "Quantum attacks on elliptic cu",
-      "summary": "Shor's algorithm for the discrete logarithm problem splits into a pre-key phase,",
-      "url": "https://arxiv.org/abs/2612.13694v1",
+      "title": "How squeezing shapes the relat",
+      "summary": "Heat and spin currents are central to quantum thermodynamics and transport, but ",
+      "url": "https://arxiv.org/abs/2612.15480v1",
       "source": "arXiv 量子物理",
-      "published": "2026-12-08T18:59:23Z",
+      "published": "2026-12-09T18:56:49Z",
       "category": "physics"
     },
     {
-      "title": "Belief Propagation for Tensor ",
-      "summary": "Belief propagation (BP), long a workhorse of statistical inference and error cor",
-      "url": "https://arxiv.org/abs/2612.13693v1",
+      "title": "Listen to the vacuum: quantum ",
+      "summary": "Quantum field theory predicts that any two disjoint spatial regions are entangle",
+      "url": "https://arxiv.org/abs/2612.15457v1",
       "source": "arXiv 量子物理",
-      "published": "2026-12-08T18:59:02Z",
+      "published": "2026-12-09T18:47:15Z",
       "category": "physics"
     },
     {
-      "title": "事关网络安全！特朗普AI工作组周三召开重磅会议 多行业领袖齐",
-      "summary": "事关网络安全！特朗普AI工作组周三召开重磅会议 多行业领袖齐聚 &nbsp;&nbsp; 财联社",
-      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1aQjM0ZmQ4UVhGQ1FLRjRQZDloQVVIa0w1NXFaNmhneDhjVDBLWEMxODViTlhQQ28xSDNReDRWampBRXlWZDdGYQ?oc=5",
+      "title": "到2027年，AI将贯穿北京医疗卫生机构诊疗及运行管理全链条",
+      "summary": "到2027年，AI将贯穿北京医疗卫生机构诊疗及运行管理全链条 &nbsp;&nbsp; 国际科技创新中心",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5aTmtDcE84eWV3MTRVVExxaXdKRVMtQnFyaGFpZWhlLVRwd2tfYnU0YXUtTmNaZEd6djNjcHVUajhmb2pLWGZueTVOZFZBWDNPSXVnb1VUOWlqenpEaTRJQjZRZUVMSEZlWUhyMXlwTm4?oc=5",
       "source": "Google News 人工智能",
-      "published": "Wed, 09 Dec 2026 03:03:00 GMT",
+      "published": "Thu, 10 Dec 2026 08:33:27 GMT",
       "category": "ai"
     },
     {
-      "title": "全国首个！北京这个研究院为AI翻译装上“质量阀门” - 国际",
-      "summary": "全国首个！北京这个研究院为AI翻译装上“质量阀门” &nbsp;&nbsp; 国际科技创新中心",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9kR0NldDM2RUtlREJqekVkb1lXNHdwUVl3ZGxhTkRmZzZ2a1BFdk1NUzlmandKa3IwOGVoNHVWakRtMS13TFNrNTNwZ0QwUzBxb1pBWXhyWVk3WjAySEJ4SmdXc04taWFWTGluYVZaVXE?oc=5",
+      "title": "月访问量已超3亿次，AI办公谁在用？ - 中国科技网",
+      "summary": "月访问量已超3亿次，AI办公谁在用？ &nbsp;&nbsp; 中国科技网",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1ZWTdaaVFZMkpMQ2tYY2RnZ1EyMHhTT3Iyd0kycF9HT1FhZmVuZzR3RDhWVWpzMnFUS0s5SFJYeWRBRmdhSUFVX215ZEdfbUYxcGc1aTU1ejVUZW5qMHNlRkdxWVBPZFBEXzNqTXl1UUk?oc=5",
       "source": "Google News 人工智能",
-      "published": "Wed, 09 Dec 2026 03:06:11 GMT",
+      "published": "Thu, 10 Dec 2026 07:45:05 GMT",
       "category": "ai"
     },
     {
-      "title": "涉偷运 Nvidia 芯片到中国 美国起诉 Megaspee",
-      "summary": "涉偷运 Nvidia 芯片到中国 美国起诉 Megaspeed 关联人士 &nbsp;&nbsp; BBC",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9QaWhKWXFtWEdMM0Rtamx3SUpCaUstWTVwV09Rc2NsdHBvY1EwdTVoc29LLUUtOFd3X2c5UTBVRFVReHJoQXZHbVNnTW9RcE02U3JoaDBVU25sVjhzenA2bmtKemV4MmvSAWxBVV95cUxOQ3ZqbzhaSmhIUmF6THZiRmFLREhVdWlxMlNEMGRjV2RPZXhUeE91cmptQWtxbmIwRXNGaDJidzBJQzJOM2VSVDE3TmFoc3ZUYTJpTEZ3R0c5Z0J0dk50bXYzZll3THFCcFkxVEs?oc=5",
+      "title": "芯片巨头一家独吃：台积电Q3在晶圆代工市场份额增至74% -",
+      "summary": "芯片巨头一家独吃：台积电Q3在晶圆代工市场份额增至74% &nbsp;&nbsp; 财联社",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE8wT2JXcnpJanpxVm16dFpXeEh1N3V4MjhKeDFNUlBqQ1hGRDY4TzZNNVRac3BDQVdrd1RXVGVPeGloTGI0TTF0MQ?oc=5",
       "source": "Google News 科技发展",
-      "published": "Wed, 09 Dec 2026 03:52:23 GMT",
+      "published": "Thu, 10 Dec 2026 07:11:00 GMT",
       "category": "tech"
     },
     {
-      "title": "深耕Sub-1GHz射频芯片 华普微冲刺创业板 - 经济参考",
-      "summary": "深耕Sub-1GHz射频芯片 华普微冲刺创业板 &nbsp;&nbsp; 经济参考报",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOR1VFYWdPN3E0UTFtdzNVMGd0cUZfRThLdExZSlRIcjBjd3FVYXEtNVczTVRyWXBKaENqTFlvSlk3bUZJZFNTOHpyTHVwaF9LQnVzdGZBa0FQYnNKaUtMdDB0TWpDNnpPUkg5eXBJMEVlVjVFT2Q1Yi04dWVweVF3OQ?oc=5",
+      "title": "拉上英伟达、用上AI，日本芯片巨头要挑战台积电 - 观察者网",
+      "summary": "拉上英伟达、用上AI，日本芯片巨头要挑战台积电 &nbsp;&nbsp; 观察者网",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFAtZS01cFNQczZmcndXaV82SG9Pa0c1NnJrR1RqbmJCR2ZwMnBXOXUwNDlxWDdreVJ1SnJXQTFtS1R4dE10S3NWXzA2eGRybjVVTzN2NFdfazdrUlg2Q3NIdThjWU4?oc=5",
       "source": "Google News 科技发展",
-      "published": "Wed, 09 Dec 2026 03:07:48 GMT",
+      "published": "Thu, 10 Dec 2026 08:13:00 GMT",
       "category": "tech"
     },
     {
-      "title": "Secure your repository in two ",
-      "summary": "Meet gh secure, a free command line extension that turns on the core security se",
-      "url": "https://blog.github.com/security/secure-your-repository-in-two-minutes-gh-secure/",
+      "title": "GitHub availability report: No",
+      "summary": "In November, we experienced five incidents that resulted in degraded performance",
+      "url": "https://blog.github.com/news-insights/company-news/github-availability-report-november-2026/",
       "source": "GitHub Blog",
-      "published": "Tue, 08 Dec 2026 20:06:26 +0000",
+      "published": "Thu, 10 Dec 2026 01:36:41 +0000",
       "category": "github"
     },
     {
-      "title": "Copilot Fusion: #1 among codin",
-      "summary": "Copilot Fusion chooses the models, workflow, and reasoning effort for every turn",
-      "url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
+      "title": "Creative coding from algoraves",
+      "summary": "We sat down with computational artist and developer Char Stiles to discuss what ",
+      "url": "https://blog.github.com/ai-and-ml/generative-ai/podcast-from-algoraves-to-quantum-computing/",
       "source": "GitHub Blog",
-      "published": "Mon, 07 Dec 2026 16:54:29 +0000",
+      "published": "Wed, 09 Dec 2026 18:29:37 +0000",
       "category": "github"
     }
   ]
