@@ -1,61 +1,69 @@
 {
-  "updated_at": "2026-12-10T11:36:00.918101+00:00",
+  "updated_at": "2026-12-11T12:21:20.058336+00:00",
   "categories": {
     "physics": [
       {
-        "title": "How squeezing shapes the relat",
-        "summary": "Heat and spin currents are central to quantum thermodynamics and transport, but ",
-        "url": "https://arxiv.org/abs/2612.15480v1",
+        "title": "Nanocavity-enabled anti-Stokes",
+        "summary": "Anti-Stokes photoluminescence (asPL) from colloidal semiconductor quantum dots (",
+        "url": "https://arxiv.org/abs/2612.17341v1",
         "source": "arXiv 量子物理",
-        "published": "2026-12-09T18:56:49Z",
+        "published": "2026-12-10T18:59:51Z",
         "category": "physics"
       },
       {
-        "title": "Listen to the vacuum: quantum ",
-        "summary": "Quantum field theory predicts that any two disjoint spatial regions are entangle",
-        "url": "https://arxiv.org/abs/2612.15457v1",
+        "title": "Quantum dynamics of repeated G",
+        "summary": "Local occupancy constraints play a central role in strongly correlated electron ",
+        "url": "https://arxiv.org/abs/2612.17337v1",
         "source": "arXiv 量子物理",
-        "published": "2026-12-09T18:47:15Z",
+        "published": "2026-12-10T18:59:38Z",
         "category": "physics"
       }
     ],
     "ai": [
       {
-        "title": "到2027年，AI将贯穿北京医疗卫生机构诊疗及运行管理全链条",
-        "summary": "到2027年，AI将贯穿北京医疗卫生机构诊疗及运行管理全链条 &nbsp;&nbsp; 国际科技创新中心",
-        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5aTmtDcE84eWV3MTRVVExxaXdKRVMtQnFyaGFpZWhlLVRwd2tfYnU0YXUtTmNaZEd6djNjcHVUajhmb2pLWGZueTVOZFZBWDNPSXVnb1VUOWlqenpEaTRJQjZRZUVMSEZlWUhyMXlwTm4?oc=5",
+        "title": "Muse登陆台湾香港：AI代理能做什么？风险怎么防？ - B",
+        "summary": "Muse登陆台湾香港：AI代理能做什么？风险怎么防？ &nbsp;&nbsp; BBC",
+        "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5semlEdFVDMDRRY1BmbExVNmZTTkZrSFNVMHBRWklxVVduZ2VJVElLTFQ1Y2xjdmhTSGp4NW8wMF9WcTNPUkRvRjlxbzBLMlJHc0poY1pXRnZpY2Jxck1YcWwtZjkzUnPSAWxBVV95cUxNVVVYMi1DNHgzWmJNQXd6UTlkR1BheVRIbnVHTDV6R3l0MlN6Ni14cVRBMmtud1ZoeFdIeHp4WFN2WUNwY2I4U2E0VFlMTVBta1NxRmNDMkJDM3F6X0NLQVJQRW0yakpLNm9ZVVQ?oc=5",
         "source": "Google News 人工智能",
-        "published": "Thu, 10 Dec 2026 08:33:27 GMT",
+        "published": "Fri, 11 Dec 2026 10:11:52 GMT",
         "category": "ai"
       },
       {
-        "title": "月访问量已超3亿次，AI办公谁在用？ - 中国科技网",
-        "summary": "月访问量已超3亿次，AI办公谁在用？ &nbsp;&nbsp; 中国科技网",
-        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1ZWTdaaVFZMkpMQ2tYY2RnZ1EyMHhTT3Iyd0kycF9HT1FhZmVuZzR3RDhWVWpzMnFUS0s5SFJYeWRBRmdhSUFVX215ZEdfbUYxcGc1aTU1ejVUZW5qMHNlRkdxWVBPZFBEXzNqTXl1UUk?oc=5",
+        "title": "四川青少年人工智能学院正式揭牌成立 - 中国科技网",
+        "summary": "四川青少年人工智能学院正式揭牌成立 &nbsp;&nbsp; 中国科技网",
+        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5PSVRMTFhQMDNqVi1hUTFMcURwS2dnQ21UR3lYa1Fpd2E5QkNwaHZnNkJ1blcxMlp3Sk9xdk03X1NNQ1pJNGJCYlE1V2Z0dFEtVHRTdTQyWFFmeVAwSnhrU1NURGhxVHdQRTA1NDFXY28?oc=5",
         "source": "Google News 人工智能",
-        "published": "Thu, 10 Dec 2026 07:45:05 GMT",
+        "published": "Fri, 11 Dec 2026 10:23:28 GMT",
         "category": "ai"
       }
     ],
     "tech": [
       {
-        "title": "芯片巨头一家独吃：台积电Q3在晶圆代工市场份额增至74% -",
-        "summary": "芯片巨头一家独吃：台积电Q3在晶圆代工市场份额增至74% &nbsp;&nbsp; 财联社",
-        "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE8wT2JXcnpJanpxVm16dFpXeEh1N3V4MjhKeDFNUlBqQ1hGRDY4TzZNNVRac3BDQVdrd1RXVGVPeGloTGI0TTF0MQ?oc=5",
+        "title": "黄仁勋再受国会质询 宣布英伟达推出计划 防范芯片流向中国 -",
+        "summary": "黄仁勋再受国会质询 宣布英伟达推出计划 防范芯片流向中国 &nbsp;&nbsp; DW.com",
+        "url": "https://news.google.com/rss/articles/CBMi0gJBVV95cUxNUzdUZXVwcHNjRGtqY0xYYUFTVWtnUzVFZmZZRG5CbTA2WDRoTWJlOGhxVFZTMVFjQW56SHRfZ1ZDSS15T0NRdmVsRjl4WVBUSUlON2U3T2FaZ1I2MTFtbE9hV19JR1BiTDVqdWpyNDhWcnduYmszbnlxY1dDZTNuYjN3b2tqbmtRSWxhTUNob2R1NENsYmlJZ0c4czRSMHR6VlE4cmFJWGxwdU9rUkp2SUx0Zm0yQVN6dTZidlB6MGwzMUgyS2NQMnNpemFCX1IySU5sNDVERXFrZW1DWXBwU1BKaEdVdDVEQ3Blemt3d0IybG1zcWVvQndqR1UtYUh1NnBpSE1nYkpCY011VW5FNlVBdXRFQ2pDMlg4RU1vcFFYeTFMSHdKRDZwV3hhYWowczNZMkJSUlNDS2pfOFpRSGxvdTRmN3pBbC1pRUoxTVFkQdIB0gJBVV95cUxQdmNzTmtUY2R6MjRfbEQwTjNVZkZ6SmNDTXB2N0NLcC04Tlk4QUlZVDdkTjNOZlZlT25fXy1FaHFDUFUtbVBxcGJhYzBlWjRzV0EtdmUyNVZ2OTdKM2ZoeGN0U2YzWl8xNjQ2cjJqUG5NblhMYmk3V01MY0V5RjZxLWFHTVVrWDZoakFZczkwYjdyYWJlRlN0RjlDVFFkYm9wY1hFZS1Td0xEWjFNeERuYXhXZzNZeW9JeXhFYmp2ekN1VHN5d1Z2OGgzTU9iSzEwZGMzRGRiZGVXUU9BTG0xeG5IZnNoV1FnVDRpV1RMU2VhUW9KTlhybERsZkJjS2tNTXplVGtaYmI2SXkyaC0wT0QtSHM2Q0plZVcwNEdrM21mT1RHWWtYeHF3YkwzeWlVVkxvR2lFVFBVZC1TaEFITHRNQ2NhRXJCcnhGMkoxLUVpUQ?oc=5",
         "source": "Google News 科技发展",
-        "published": "Thu, 10 Dec 2026 07:11:00 GMT",
+        "published": "Fri, 11 Dec 2026 11:57:34 GMT",
         "category": "tech"
       },
       {
-        "title": "拉上英伟达、用上AI，日本芯片巨头要挑战台积电 - 观察者网",
-        "summary": "拉上英伟达、用上AI，日本芯片巨头要挑战台积电 &nbsp;&nbsp; 观察者网",
-        "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFAtZS01cFNQczZmcndXaV82SG9Pa0c1NnJrR1RqbmJCR2ZwMnBXOXUwNDlxWDdreVJ1SnJXQTFtS1R4dE10S3NWXzA2eGRybjVVTzN2NFdfazdrUlg2Q3NIdThjWU4?oc=5",
+        "title": "破解新能源电池多重痛点，“潍柴蓝芯”来了 - 国际科技创新中",
+        "summary": "破解新能源电池多重痛点，“潍柴蓝芯”来了 &nbsp;&nbsp; 国际科技创新中心",
+        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5lMkx3WDJwUDI1d2RVMXRDbGRTRjhocldIQVQwOFdWS2tTTDhvZEJXaUgwT3gyUG9tUHlmSEFSYThKbFlzOWNSSG5MRTJtRmhsaFJnUDE1WVpST0syVFdsUzBrbVdsMWxtY0NrUXhCa3I?oc=5",
         "source": "Google News 科技发展",
-        "published": "Thu, 10 Dec 2026 08:13:00 GMT",
+        "published": "Fri, 11 Dec 2026 09:14:50 GMT",
         "category": "tech"
       }
     ],
     "github": [
+      {
+        "title": "Update on the May 2026 GitHub ",
+        "summary": "We have completed our review of this incident. In this post, we’re sharing the r",
+        "url": "https://blog.github.com/security/update-on-the-may-2026-github-security-incident/",
+        "source": "GitHub Blog",
+        "published": "Thu, 10 Dec 2026 22:01:44 +0000",
+        "category": "github"
+      },
       {
         "title": "GitHub availability report: No",
         "summary": "In November, we experienced five incidents that resulted in degraded performance",
@@ -63,65 +71,65 @@
         "source": "GitHub Blog",
         "published": "Thu, 10 Dec 2026 01:36:41 +0000",
         "category": "github"
-      },
-      {
-        "title": "Creative coding from algoraves",
-        "summary": "We sat down with computational artist and developer Char Stiles to discuss what ",
-        "url": "https://blog.github.com/ai-and-ml/generative-ai/podcast-from-algoraves-to-quantum-computing/",
-        "source": "GitHub Blog",
-        "published": "Wed, 09 Dec 2026 18:29:37 +0000",
-        "category": "github"
       }
     ]
   },
   "items": [
     {
-      "title": "How squeezing shapes the relat",
-      "summary": "Heat and spin currents are central to quantum thermodynamics and transport, but ",
-      "url": "https://arxiv.org/abs/2612.15480v1",
+      "title": "Nanocavity-enabled anti-Stokes",
+      "summary": "Anti-Stokes photoluminescence (asPL) from colloidal semiconductor quantum dots (",
+      "url": "https://arxiv.org/abs/2612.17341v1",
       "source": "arXiv 量子物理",
-      "published": "2026-12-09T18:56:49Z",
+      "published": "2026-12-10T18:59:51Z",
       "category": "physics"
     },
     {
-      "title": "Listen to the vacuum: quantum ",
-      "summary": "Quantum field theory predicts that any two disjoint spatial regions are entangle",
-      "url": "https://arxiv.org/abs/2612.15457v1",
+      "title": "Quantum dynamics of repeated G",
+      "summary": "Local occupancy constraints play a central role in strongly correlated electron ",
+      "url": "https://arxiv.org/abs/2612.17337v1",
       "source": "arXiv 量子物理",
-      "published": "2026-12-09T18:47:15Z",
+      "published": "2026-12-10T18:59:38Z",
       "category": "physics"
     },
     {
-      "title": "到2027年，AI将贯穿北京医疗卫生机构诊疗及运行管理全链条",
-      "summary": "到2027年，AI将贯穿北京医疗卫生机构诊疗及运行管理全链条 &nbsp;&nbsp; 国际科技创新中心",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5aTmtDcE84eWV3MTRVVExxaXdKRVMtQnFyaGFpZWhlLVRwd2tfYnU0YXUtTmNaZEd6djNjcHVUajhmb2pLWGZueTVOZFZBWDNPSXVnb1VUOWlqenpEaTRJQjZRZUVMSEZlWUhyMXlwTm4?oc=5",
+      "title": "Muse登陆台湾香港：AI代理能做什么？风险怎么防？ - B",
+      "summary": "Muse登陆台湾香港：AI代理能做什么？风险怎么防？ &nbsp;&nbsp; BBC",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5semlEdFVDMDRRY1BmbExVNmZTTkZrSFNVMHBRWklxVVduZ2VJVElLTFQ1Y2xjdmhTSGp4NW8wMF9WcTNPUkRvRjlxbzBLMlJHc0poY1pXRnZpY2Jxck1YcWwtZjkzUnPSAWxBVV95cUxNVVVYMi1DNHgzWmJNQXd6UTlkR1BheVRIbnVHTDV6R3l0MlN6Ni14cVRBMmtud1ZoeFdIeHp4WFN2WUNwY2I4U2E0VFlMTVBta1NxRmNDMkJDM3F6X0NLQVJQRW0yakpLNm9ZVVQ?oc=5",
       "source": "Google News 人工智能",
-      "published": "Thu, 10 Dec 2026 08:33:27 GMT",
+      "published": "Fri, 11 Dec 2026 10:11:52 GMT",
       "category": "ai"
     },
     {
-      "title": "月访问量已超3亿次，AI办公谁在用？ - 中国科技网",
-      "summary": "月访问量已超3亿次，AI办公谁在用？ &nbsp;&nbsp; 中国科技网",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1ZWTdaaVFZMkpMQ2tYY2RnZ1EyMHhTT3Iyd0kycF9HT1FhZmVuZzR3RDhWVWpzMnFUS0s5SFJYeWRBRmdhSUFVX215ZEdfbUYxcGc1aTU1ejVUZW5qMHNlRkdxWVBPZFBEXzNqTXl1UUk?oc=5",
+      "title": "四川青少年人工智能学院正式揭牌成立 - 中国科技网",
+      "summary": "四川青少年人工智能学院正式揭牌成立 &nbsp;&nbsp; 中国科技网",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5PSVRMTFhQMDNqVi1hUTFMcURwS2dnQ21UR3lYa1Fpd2E5QkNwaHZnNkJ1blcxMlp3Sk9xdk03X1NNQ1pJNGJCYlE1V2Z0dFEtVHRTdTQyWFFmeVAwSnhrU1NURGhxVHdQRTA1NDFXY28?oc=5",
       "source": "Google News 人工智能",
-      "published": "Thu, 10 Dec 2026 07:45:05 GMT",
+      "published": "Fri, 11 Dec 2026 10:23:28 GMT",
       "category": "ai"
     },
     {
-      "title": "芯片巨头一家独吃：台积电Q3在晶圆代工市场份额增至74% -",
-      "summary": "芯片巨头一家独吃：台积电Q3在晶圆代工市场份额增至74% &nbsp;&nbsp; 财联社",
-      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE8wT2JXcnpJanpxVm16dFpXeEh1N3V4MjhKeDFNUlBqQ1hGRDY4TzZNNVRac3BDQVdrd1RXVGVPeGloTGI0TTF0MQ?oc=5",
+      "title": "黄仁勋再受国会质询 宣布英伟达推出计划 防范芯片流向中国 -",
+      "summary": "黄仁勋再受国会质询 宣布英伟达推出计划 防范芯片流向中国 &nbsp;&nbsp; DW.com",
+      "url": "https://news.google.com/rss/articles/CBMi0gJBVV95cUxNUzdUZXVwcHNjRGtqY0xYYUFTVWtnUzVFZmZZRG5CbTA2WDRoTWJlOGhxVFZTMVFjQW56SHRfZ1ZDSS15T0NRdmVsRjl4WVBUSUlON2U3T2FaZ1I2MTFtbE9hV19JR1BiTDVqdWpyNDhWcnduYmszbnlxY1dDZTNuYjN3b2tqbmtRSWxhTUNob2R1NENsYmlJZ0c4czRSMHR6VlE4cmFJWGxwdU9rUkp2SUx0Zm0yQVN6dTZidlB6MGwzMUgyS2NQMnNpemFCX1IySU5sNDVERXFrZW1DWXBwU1BKaEdVdDVEQ3Blemt3d0IybG1zcWVvQndqR1UtYUh1NnBpSE1nYkpCY011VW5FNlVBdXRFQ2pDMlg4RU1vcFFYeTFMSHdKRDZwV3hhYWowczNZMkJSUlNDS2pfOFpRSGxvdTRmN3pBbC1pRUoxTVFkQdIB0gJBVV95cUxQdmNzTmtUY2R6MjRfbEQwTjNVZkZ6SmNDTXB2N0NLcC04Tlk4QUlZVDdkTjNOZlZlT25fXy1FaHFDUFUtbVBxcGJhYzBlWjRzV0EtdmUyNVZ2OTdKM2ZoeGN0U2YzWl8xNjQ2cjJqUG5NblhMYmk3V01MY0V5RjZxLWFHTVVrWDZoakFZczkwYjdyYWJlRlN0RjlDVFFkYm9wY1hFZS1Td0xEWjFNeERuYXhXZzNZeW9JeXhFYmp2ekN1VHN5d1Z2OGgzTU9iSzEwZGMzRGRiZGVXUU9BTG0xeG5IZnNoV1FnVDRpV1RMU2VhUW9KTlhybERsZkJjS2tNTXplVGtaYmI2SXkyaC0wT0QtSHM2Q0plZVcwNEdrM21mT1RHWWtYeHF3YkwzeWlVVkxvR2lFVFBVZC1TaEFITHRNQ2NhRXJCcnhGMkoxLUVpUQ?oc=5",
       "source": "Google News 科技发展",
-      "published": "Thu, 10 Dec 2026 07:11:00 GMT",
+      "published": "Fri, 11 Dec 2026 11:57:34 GMT",
       "category": "tech"
     },
     {
-      "title": "拉上英伟达、用上AI，日本芯片巨头要挑战台积电 - 观察者网",
-      "summary": "拉上英伟达、用上AI，日本芯片巨头要挑战台积电 &nbsp;&nbsp; 观察者网",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFAtZS01cFNQczZmcndXaV82SG9Pa0c1NnJrR1RqbmJCR2ZwMnBXOXUwNDlxWDdreVJ1SnJXQTFtS1R4dE10S3NWXzA2eGRybjVVTzN2NFdfazdrUlg2Q3NIdThjWU4?oc=5",
+      "title": "破解新能源电池多重痛点，“潍柴蓝芯”来了 - 国际科技创新中",
+      "summary": "破解新能源电池多重痛点，“潍柴蓝芯”来了 &nbsp;&nbsp; 国际科技创新中心",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5lMkx3WDJwUDI1d2RVMXRDbGRTRjhocldIQVQwOFdWS2tTTDhvZEJXaUgwT3gyUG9tUHlmSEFSYThKbFlzOWNSSG5MRTJtRmhsaFJnUDE1WVpST0syVFdsUzBrbVdsMWxtY0NrUXhCa3I?oc=5",
       "source": "Google News 科技发展",
-      "published": "Thu, 10 Dec 2026 08:13:00 GMT",
+      "published": "Fri, 11 Dec 2026 09:14:50 GMT",
       "category": "tech"
+    },
+    {
+      "title": "Update on the May 2026 GitHub ",
+      "summary": "We have completed our review of this incident. In this post, we’re sharing the r",
+      "url": "https://blog.github.com/security/update-on-the-may-2026-github-security-incident/",
+      "source": "GitHub Blog",
+      "published": "Thu, 10 Dec 2026 22:01:44 +0000",
+      "category": "github"
     },
     {
       "title": "GitHub availability report: No",
@@ -129,14 +137,6 @@
       "url": "https://blog.github.com/news-insights/company-news/github-availability-report-november-2026/",
       "source": "GitHub Blog",
       "published": "Thu, 10 Dec 2026 01:36:41 +0000",
-      "category": "github"
-    },
-    {
-      "title": "Creative coding from algoraves",
-      "summary": "We sat down with computational artist and developer Char Stiles to discuss what ",
-      "url": "https://blog.github.com/ai-and-ml/generative-ai/podcast-from-algoraves-to-quantum-computing/",
-      "source": "GitHub Blog",
-      "published": "Wed, 09 Dec 2026 18:29:37 +0000",
       "category": "github"
     }
   ]
