@@ -1,57 +1,57 @@
 {
-  "updated_at": "2026-12-15T17:04:37.398481+00:00",
+  "updated_at": "2026-12-16T10:19:51.680726+00:00",
   "categories": {
     "physics": [
       {
-        "title": "Hilbert space staggering for m",
-        "summary": "A family of non-Hermitian operators ($\\hat{h}_{\\rm NH}$), obtained by augmenting",
-        "url": "https://arxiv.org/abs/2612.22958v1",
+        "title": "Classical Verification of Quan",
+        "summary": "We show that a public random oracle alone suffices for classical verification of",
+        "url": "https://arxiv.org/abs/2612.25138v1",
         "source": "arXiv 量子物理",
-        "published": "2026-12-14T18:59:32Z",
+        "published": "2026-12-15T18:58:09Z",
         "category": "physics"
       },
       {
-        "title": "How to analyse stateful device",
-        "summary": "Obtaining optimal device independent variants of many information-theoretically ",
-        "url": "https://arxiv.org/abs/2612.22955v1",
+        "title": "Bulk Strong Zero Modes at Infi",
+        "summary": "Majorana zero modes are conventionally a hallmark of gapped topological phases, ",
+        "url": "https://arxiv.org/abs/2612.25126v1",
         "source": "arXiv 量子物理",
-        "published": "2026-12-14T18:59:25Z",
+        "published": "2026-12-15T18:55:52Z",
         "category": "physics"
       }
     ],
     "ai": [
       {
-        "title": "郭明錤：OpenAI首款AI硬件明年出货料达700万台 或成",
-        "summary": "郭明錤：OpenAI首款AI硬件明年出货料达700万台 或成IPO关键卖点 &nbsp;&nbsp; 财联社",
-        "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE85aGdzcFdxbUFGU2w0N1hGOGpJel9sS0R6WmRSdUZfLUJCanc0bVR5UW1zVktSWkxLNjJteXpWYWlwNnNrUjdHYg?oc=5",
+        "title": "欧盟拟禁止AI裁人 人事决定权须留人手 - 新华网",
+        "summary": "欧盟拟禁止AI裁人 人事决定权须留人手 &nbsp;&nbsp; 新华网",
+        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5fTkJmaXdPUHRNaVlzTGNfZWRiSG84eDh1TU91V0dDeFBXZkNCMjBKUGRneUdPN3doTG81MGsxSm1fUWd1akRVUGJzWWxWN19NeVNybjg1MDhlbzBSRmxiRUtaUTBPbC1pU3pYQXFuTUhtdWhWVDVES1hzSUx2OTA?oc=5",
         "source": "Google News 人工智能",
-        "published": "Tue, 15 Dec 2026 12:06:34 GMT",
+        "published": "Wed, 16 Dec 2026 07:08:00 GMT",
         "category": "ai"
       },
       {
-        "title": "清北综合研究：AI进入物理世界三大致命链路 - 安全内参",
-        "summary": "清北综合研究：AI进入物理世界三大致命链路 &nbsp;&nbsp; 安全内参",
-        "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBGZU5RLW0zNk5ySjR0ZnBBeWh4alYtZ19QdXNwbURWYzhLaTd0MjRfdGJjWkN3bUp0SThycGdWYzMtNWo4dFFPM3NXUHFaUQ?oc=5",
+        "title": "【专题报道】“安全不能等待”：聚焦人工智能安全 三大科技巨头",
+        "summary": "【专题报道】“安全不能等待”：聚焦人工智能安全 三大科技巨头在联合国发声 &nbsp;&nbsp; UN News",
+        "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE53NTlZQWZrY3FmV3BhUlFZT2RjM2FtQmszZXlidW9IYzB1SDlPazgyNlNRWlFNT1FaN3pzYkRxX1lTUWFVbmtpaWQ1X3lCZnpwRXZoZlF2VQ?oc=5",
         "source": "Google News 人工智能",
-        "published": "Tue, 15 Dec 2026 11:58:57 GMT",
+        "published": "Wed, 16 Dec 2026 01:10:23 GMT",
         "category": "ai"
       }
     ],
     "tech": [
       {
-        "title": "国产高端算力新品密集发布 芯片、超节点强化协同突破 - 证券",
-        "summary": "国产高端算力新品密集发布 芯片、超节点强化协同突破 &nbsp;&nbsp; 证券之星",
-        "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5SNDVVcWZMS3NWV0tWVTRRLVJGTGwwdURvTFN2dmVTOWF3bTIzbFlKS015MmlNMHA5Z2Zoa1lxWEtqbVRhbEdxbHhYc1NqS0VfNWdrRzBCQkZQWU9qNkdtSEVB?oc=5",
+        "title": "特朗普：美方愿意扩大对华芯片出口 - 国际电子商情",
+        "summary": "特朗普：美方愿意扩大对华芯片出口 &nbsp;&nbsp; 国际电子商情",
+        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFB1Qkw3eU13X3A3TkdGb3VGR3h5ZW5WYk1SLXhDbkZyRmxaZUI5eE1xc0FwYUhTaTlBOXYzNzE0V1ZxS2ViTHU4d2lZbHZvTkRZOEE?oc=5",
         "source": "Google News 科技发展",
-        "published": "Tue, 15 Dec 2026 13:26:05 GMT",
+        "published": "Wed, 16 Dec 2026 05:55:44 GMT",
         "category": "tech"
       },
       {
-        "title": "迈阿密特习会——约翰·李谈美中贸易、芯片管制与台海安全 - ",
-        "summary": "迈阿密特习会——约翰·李谈美中贸易、芯片管制与台海安全 &nbsp;&nbsp; 美国之音",
-        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPajVuT1lZa3I5X2pCSjFmRU5TajNXNDU2amVPVU5uMDREUXhzZkdPb3QzVUQzWHBubUVTNUZORnZJWUdJQlh4RmNqWV8yLXM3bVVVUS1MSWdXNG15Vm4tdTE1X2VsSDUtdzBMcVlZOFRnWFpqbmF1ZFpHRE84TTNoLWkwUktqRERFQi1TM0l1bzVKUnhqMF9TeVZR0gGcAUFVX3lxTE9DZDAyc1hiZnZSYkhPQVo3R3dCVkN1OU5INWJHOTRjdmZ4eWhDMC1xYnVsaHNtTEtQZHRHMTdicDgzeGU5NHZ6Y2IyOUtkYkN3M2toOGRSSVN4NHFoSWpLdHJ0elZxbEliYkwzcW43TjRHLVJaaXVGa2ZtZWJfNjJmV1NOOWtZaUE1eFhSQndZSl83cmE4Nk81ZHpiTQ?oc=5",
+        "title": "芯片股或明年Q1触底！美银2027五大精选出炉 英伟达“落榜",
+        "summary": "芯片股或明年Q1触底！美银2027五大精选出炉 英伟达“落榜” &nbsp;&nbsp; 财联社",
+        "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5KS2pEaFNtNWlNbTlsR1QwU3ZWSElMZHVTcVNSTHVrWmtkaV9vRGlwVWVuakNWMlF1azBDSWk5dkl6TE5mX1BFVA?oc=5",
         "source": "Google News 科技发展",
-        "published": "Tue, 15 Dec 2026 14:27:12 GMT",
+        "published": "Wed, 16 Dec 2026 03:22:00 GMT",
         "category": "tech"
       }
     ],
@@ -76,51 +76,51 @@
   },
   "items": [
     {
-      "title": "Hilbert space staggering for m",
-      "summary": "A family of non-Hermitian operators ($\\hat{h}_{\\rm NH}$), obtained by augmenting",
-      "url": "https://arxiv.org/abs/2612.22958v1",
+      "title": "Classical Verification of Quan",
+      "summary": "We show that a public random oracle alone suffices for classical verification of",
+      "url": "https://arxiv.org/abs/2612.25138v1",
       "source": "arXiv 量子物理",
-      "published": "2026-12-14T18:59:32Z",
+      "published": "2026-12-15T18:58:09Z",
       "category": "physics"
     },
     {
-      "title": "How to analyse stateful device",
-      "summary": "Obtaining optimal device independent variants of many information-theoretically ",
-      "url": "https://arxiv.org/abs/2612.22955v1",
+      "title": "Bulk Strong Zero Modes at Infi",
+      "summary": "Majorana zero modes are conventionally a hallmark of gapped topological phases, ",
+      "url": "https://arxiv.org/abs/2612.25126v1",
       "source": "arXiv 量子物理",
-      "published": "2026-12-14T18:59:25Z",
+      "published": "2026-12-15T18:55:52Z",
       "category": "physics"
     },
     {
-      "title": "郭明錤：OpenAI首款AI硬件明年出货料达700万台 或成",
-      "summary": "郭明錤：OpenAI首款AI硬件明年出货料达700万台 或成IPO关键卖点 &nbsp;&nbsp; 财联社",
-      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE85aGdzcFdxbUFGU2w0N1hGOGpJel9sS0R6WmRSdUZfLUJCanc0bVR5UW1zVktSWkxLNjJteXpWYWlwNnNrUjdHYg?oc=5",
+      "title": "欧盟拟禁止AI裁人 人事决定权须留人手 - 新华网",
+      "summary": "欧盟拟禁止AI裁人 人事决定权须留人手 &nbsp;&nbsp; 新华网",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5fTkJmaXdPUHRNaVlzTGNfZWRiSG84eDh1TU91V0dDeFBXZkNCMjBKUGRneUdPN3doTG81MGsxSm1fUWd1akRVUGJzWWxWN19NeVNybjg1MDhlbzBSRmxiRUtaUTBPbC1pU3pYQXFuTUhtdWhWVDVES1hzSUx2OTA?oc=5",
       "source": "Google News 人工智能",
-      "published": "Tue, 15 Dec 2026 12:06:34 GMT",
+      "published": "Wed, 16 Dec 2026 07:08:00 GMT",
       "category": "ai"
     },
     {
-      "title": "清北综合研究：AI进入物理世界三大致命链路 - 安全内参",
-      "summary": "清北综合研究：AI进入物理世界三大致命链路 &nbsp;&nbsp; 安全内参",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBGZU5RLW0zNk5ySjR0ZnBBeWh4alYtZ19QdXNwbURWYzhLaTd0MjRfdGJjWkN3bUp0SThycGdWYzMtNWo4dFFPM3NXUHFaUQ?oc=5",
+      "title": "【专题报道】“安全不能等待”：聚焦人工智能安全 三大科技巨头",
+      "summary": "【专题报道】“安全不能等待”：聚焦人工智能安全 三大科技巨头在联合国发声 &nbsp;&nbsp; UN News",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE53NTlZQWZrY3FmV3BhUlFZT2RjM2FtQmszZXlidW9IYzB1SDlPazgyNlNRWlFNT1FaN3pzYkRxX1lTUWFVbmtpaWQ1X3lCZnpwRXZoZlF2VQ?oc=5",
       "source": "Google News 人工智能",
-      "published": "Tue, 15 Dec 2026 11:58:57 GMT",
+      "published": "Wed, 16 Dec 2026 01:10:23 GMT",
       "category": "ai"
     },
     {
-      "title": "国产高端算力新品密集发布 芯片、超节点强化协同突破 - 证券",
-      "summary": "国产高端算力新品密集发布 芯片、超节点强化协同突破 &nbsp;&nbsp; 证券之星",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5SNDVVcWZMS3NWV0tWVTRRLVJGTGwwdURvTFN2dmVTOWF3bTIzbFlKS015MmlNMHA5Z2Zoa1lxWEtqbVRhbEdxbHhYc1NqS0VfNWdrRzBCQkZQWU9qNkdtSEVB?oc=5",
+      "title": "特朗普：美方愿意扩大对华芯片出口 - 国际电子商情",
+      "summary": "特朗普：美方愿意扩大对华芯片出口 &nbsp;&nbsp; 国际电子商情",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFB1Qkw3eU13X3A3TkdGb3VGR3h5ZW5WYk1SLXhDbkZyRmxaZUI5eE1xc0FwYUhTaTlBOXYzNzE0V1ZxS2ViTHU4d2lZbHZvTkRZOEE?oc=5",
       "source": "Google News 科技发展",
-      "published": "Tue, 15 Dec 2026 13:26:05 GMT",
+      "published": "Wed, 16 Dec 2026 05:55:44 GMT",
       "category": "tech"
     },
     {
-      "title": "迈阿密特习会——约翰·李谈美中贸易、芯片管制与台海安全 - ",
-      "summary": "迈阿密特习会——约翰·李谈美中贸易、芯片管制与台海安全 &nbsp;&nbsp; 美国之音",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPajVuT1lZa3I5X2pCSjFmRU5TajNXNDU2amVPVU5uMDREUXhzZkdPb3QzVUQzWHBubUVTNUZORnZJWUdJQlh4RmNqWV8yLXM3bVVVUS1MSWdXNG15Vm4tdTE1X2VsSDUtdzBMcVlZOFRnWFpqbmF1ZFpHRE84TTNoLWkwUktqRERFQi1TM0l1bzVKUnhqMF9TeVZR0gGcAUFVX3lxTE9DZDAyc1hiZnZSYkhPQVo3R3dCVkN1OU5INWJHOTRjdmZ4eWhDMC1xYnVsaHNtTEtQZHRHMTdicDgzeGU5NHZ6Y2IyOUtkYkN3M2toOGRSSVN4NHFoSWpLdHJ0elZxbEliYkwzcW43TjRHLVJaaXVGa2ZtZWJfNjJmV1NOOWtZaUE1eFhSQndZSl83cmE4Nk81ZHpiTQ?oc=5",
+      "title": "芯片股或明年Q1触底！美银2027五大精选出炉 英伟达“落榜",
+      "summary": "芯片股或明年Q1触底！美银2027五大精选出炉 英伟达“落榜” &nbsp;&nbsp; 财联社",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5KS2pEaFNtNWlNbTlsR1QwU3ZWSElMZHVTcVNSTHVrWmtkaV9vRGlwVWVuakNWMlF1azBDSWk5dkl6TE5mX1BFVA?oc=5",
       "source": "Google News 科技发展",
-      "published": "Tue, 15 Dec 2026 14:27:12 GMT",
+      "published": "Wed, 16 Dec 2026 03:22:00 GMT",
       "category": "tech"
     },
     {
