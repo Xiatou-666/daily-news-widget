@@ -1,61 +1,69 @@
 {
-  "updated_at": "2026-12-16T10:19:51.680726+00:00",
+  "updated_at": "2026-12-17T03:33:59.246073+00:00",
   "categories": {
     "physics": [
       {
-        "title": "Classical Verification of Quan",
-        "summary": "We show that a public random oracle alone suffices for classical verification of",
-        "url": "https://arxiv.org/abs/2612.25138v1",
+        "title": "Critical charges and zero-ener",
+        "summary": "Thaller conjectured in 1992 that, for an electron with an anomalous magnetic mom",
+        "url": "https://arxiv.org/abs/2612.25807v1",
         "source": "arXiv 量子物理",
-        "published": "2026-12-15T18:58:09Z",
+        "published": "2026-12-16T03:11:40Z",
         "category": "physics"
       },
       {
-        "title": "Bulk Strong Zero Modes at Infi",
-        "summary": "Majorana zero modes are conventionally a hallmark of gapped topological phases, ",
-        "url": "https://arxiv.org/abs/2612.25126v1",
+        "title": "Satellite-based quantum steeri",
+        "summary": "The Gaussian quantum steering in free space is a key resource for satellite-base",
+        "url": "https://arxiv.org/abs/2612.25793v1",
         "source": "arXiv 量子物理",
-        "published": "2026-12-15T18:55:52Z",
+        "published": "2026-12-16T02:58:29Z",
         "category": "physics"
       }
     ],
     "ai": [
       {
-        "title": "欧盟拟禁止AI裁人 人事决定权须留人手 - 新华网",
-        "summary": "欧盟拟禁止AI裁人 人事决定权须留人手 &nbsp;&nbsp; 新华网",
-        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5fTkJmaXdPUHRNaVlzTGNfZWRiSG84eDh1TU91V0dDeFBXZkNCMjBKUGRneUdPN3doTG81MGsxSm1fUWd1akRVUGJzWWxWN19NeVNybjg1MDhlbzBSRmxiRUtaUTBPbC1pU3pYQXFuTUhtdWhWVDVES1hzSUx2OTA?oc=5",
+        "title": "广州着力完善覆盖“基础层—技术层—应用层”的人工智能产业链条",
+        "summary": "广州着力完善覆盖“基础层—技术层—应用层”的人工智能产业链条 &nbsp;&nbsp; 广州市人民政府",
+        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5peEN1NGtGcW1pdTlxd2JiRUd4d2l3VHgzcGQxNTg1VGdUMkxfQ2JRWnI5MF90OGMwVGUzRDR2RzJCSjFtdTQ3d01QNmpJZGJ4NVpIeVprT3Y0VTNrbTIzUFBFSlZ2OUdyN1FVTVA5WQ?oc=5",
         "source": "Google News 人工智能",
-        "published": "Wed, 16 Dec 2026 07:08:00 GMT",
+        "published": "Thu, 17 Dec 2026 02:52:47 GMT",
         "category": "ai"
       },
       {
-        "title": "【专题报道】“安全不能等待”：聚焦人工智能安全 三大科技巨头",
-        "summary": "【专题报道】“安全不能等待”：聚焦人工智能安全 三大科技巨头在联合国发声 &nbsp;&nbsp; UN News",
-        "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE53NTlZQWZrY3FmV3BhUlFZT2RjM2FtQmszZXlidW9IYzB1SDlPazgyNlNRWlFNT1FaN3pzYkRxX1lTUWFVbmtpaWQ1X3lCZnpwRXZoZlF2VQ?oc=5",
+        "title": "生成式人工智能与中国制造业的智能化变革 - 财新",
+        "summary": "生成式人工智能与中国制造业的智能化变革 &nbsp;&nbsp; 财新",
+        "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE8wMEd4dGVIOS03SHZLRFZQcFJxX1dsazVyXzNMU1p4RVJQN2N4M3lNdDZZZXZkU1RrZWRNSEdPaGV0TUhJU2kxRklsMk83aVg1UXdDei1tV3YzOFhmV1Vkamt3?oc=5",
         "source": "Google News 人工智能",
-        "published": "Wed, 16 Dec 2026 01:10:23 GMT",
+        "published": "Thu, 17 Dec 2026 02:51:00 GMT",
         "category": "ai"
       }
     ],
     "tech": [
       {
-        "title": "特朗普：美方愿意扩大对华芯片出口 - 国际电子商情",
-        "summary": "特朗普：美方愿意扩大对华芯片出口 &nbsp;&nbsp; 国际电子商情",
-        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFB1Qkw3eU13X3A3TkdGb3VGR3h5ZW5WYk1SLXhDbkZyRmxaZUI5eE1xc0FwYUhTaTlBOXYzNzE0V1ZxS2ViTHU4d2lZbHZvTkRZOEE?oc=5",
+        "title": "中国军方曾试图采购被禁售的英伟达芯片，用于新疆马兰空军基地 ",
+        "summary": "中国军方曾试图采购被禁售的英伟达芯片，用于新疆马兰空军基地 &nbsp;&nbsp; RFI",
+        "url": "https://news.google.com/rss/articles/CBMiuwNBVV95cUxOWlA1d3pPeEYxWUdUQ3ZSdmJOcGFEeTg3Tk45aERod0FmOVlieXBCc2pnZXhzSElvWjhuYjFRLXFvbXBDRGhjbEs2eDdCbmswYkstMDA5Z2dBb1hiUmRCR1dfM1ZCaXpfOEllVF8wYkx5VkdpdmNYNFNhTC1QaWlCZ1JubjY2ZFdKMWhxNFhPRl91R0hBcXNNTkdZQ2kyYVJXUFJkZGZLdFlqQXRPYTNzbzI1YmM3Z0dsQzNrdjZ0bkwzd0ZBSG5Bd2ZURUJsaWRTWVlya3FIUzhQeXZuY3NITW1aalVaQUdGTktjSl96U0F4RFJHaVdnd3ZCZW5FbENlajBOcldKUnZxUWFuNHpHUS1MUVZ3R2pNc1hVTDNaUkZEVVNRd0NaRDh1RjYwVnljR2huSmlNcnA1UmdLdXRTTzdvb25XbnptQVZrQ2VGZXc1eXVOQ0RsUTB2WnNMSzFjNlJtcjB3c1VaaXpfcEEtNnFXcUtWb1hxWktlZlEzYWplRFFJczAtOVlFamgyN3dDMS0tM2x6U1RsTm9YVkNucEpTOW1DSGZJYzFUOW1DQWRyVHVtTzRiOG52SQ?oc=5",
         "source": "Google News 科技发展",
-        "published": "Wed, 16 Dec 2026 05:55:44 GMT",
+        "published": "Wed, 16 Dec 2026 15:39:10 GMT",
         "category": "tech"
       },
       {
-        "title": "芯片股或明年Q1触底！美银2027五大精选出炉 英伟达“落榜",
-        "summary": "芯片股或明年Q1触底！美银2027五大精选出炉 英伟达“落榜” &nbsp;&nbsp; 财联社",
-        "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5KS2pEaFNtNWlNbTlsR1QwU3ZWSElMZHVTcVNSTHVrWmtkaV9vRGlwVWVuakNWMlF1azBDSWk5dkl6TE5mX1BFVA?oc=5",
+        "title": "千亿市值芯片龙头，两度炸板 - 21财经",
+        "summary": "千亿市值芯片龙头，两度炸板 &nbsp;&nbsp; 21财经",
+        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQenJTeWdqRTRheUhteU1FcUdXTlVUUmRCM1d4RzdNM1IzMXk2eTBlR2NLd3QtMnNGUFNTSERDMEl1Q0V2RkpWWGVrbzdiRUU3bGhieVZyU2l0SjBWSWUtNWRDdnRkSUR2ckxOMHVLUTVMLVNxMnhFdy1SQllneXNTZWh6bFFHQUFYY2JUeQ?oc=5",
         "source": "Google News 科技发展",
-        "published": "Wed, 16 Dec 2026 03:22:00 GMT",
+        "published": "Thu, 17 Dec 2026 03:10:47 GMT",
         "category": "tech"
       }
     ],
     "github": [
+      {
+        "title": "How to use evals to make GitHu",
+        "summary": "This step-by-step guide will help you make and improve the skills you use every ",
+        "url": "https://blog.github.com/ai-and-ml/github-copilot/how-to-use-evals-to-make-github-copilot-more-effective/",
+        "source": "GitHub Blog",
+        "published": "Wed, 16 Dec 2026 17:31:44 +0000",
+        "category": "github"
+      },
       {
         "title": "How GitHub Copilot Fusion can ",
         "summary": "In a new analysis with Microsoft's AI for Good Lab, Copilot Fusion used an estim",
@@ -63,65 +71,65 @@
         "source": "GitHub Blog",
         "published": "Tue, 15 Dec 2026 16:00:00 +0000",
         "category": "github"
-      },
-      {
-        "title": "Update on the May 2026 GitHub ",
-        "summary": "We have completed our review of this incident. In this post, we’re sharing the r",
-        "url": "https://blog.github.com/security/update-on-the-may-2026-github-security-incident/",
-        "source": "GitHub Blog",
-        "published": "Thu, 10 Dec 2026 22:01:44 +0000",
-        "category": "github"
       }
     ]
   },
   "items": [
     {
-      "title": "Classical Verification of Quan",
-      "summary": "We show that a public random oracle alone suffices for classical verification of",
-      "url": "https://arxiv.org/abs/2612.25138v1",
+      "title": "Critical charges and zero-ener",
+      "summary": "Thaller conjectured in 1992 that, for an electron with an anomalous magnetic mom",
+      "url": "https://arxiv.org/abs/2612.25807v1",
       "source": "arXiv 量子物理",
-      "published": "2026-12-15T18:58:09Z",
+      "published": "2026-12-16T03:11:40Z",
       "category": "physics"
     },
     {
-      "title": "Bulk Strong Zero Modes at Infi",
-      "summary": "Majorana zero modes are conventionally a hallmark of gapped topological phases, ",
-      "url": "https://arxiv.org/abs/2612.25126v1",
+      "title": "Satellite-based quantum steeri",
+      "summary": "The Gaussian quantum steering in free space is a key resource for satellite-base",
+      "url": "https://arxiv.org/abs/2612.25793v1",
       "source": "arXiv 量子物理",
-      "published": "2026-12-15T18:55:52Z",
+      "published": "2026-12-16T02:58:29Z",
       "category": "physics"
     },
     {
-      "title": "欧盟拟禁止AI裁人 人事决定权须留人手 - 新华网",
-      "summary": "欧盟拟禁止AI裁人 人事决定权须留人手 &nbsp;&nbsp; 新华网",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5fTkJmaXdPUHRNaVlzTGNfZWRiSG84eDh1TU91V0dDeFBXZkNCMjBKUGRneUdPN3doTG81MGsxSm1fUWd1akRVUGJzWWxWN19NeVNybjg1MDhlbzBSRmxiRUtaUTBPbC1pU3pYQXFuTUhtdWhWVDVES1hzSUx2OTA?oc=5",
+      "title": "广州着力完善覆盖“基础层—技术层—应用层”的人工智能产业链条",
+      "summary": "广州着力完善覆盖“基础层—技术层—应用层”的人工智能产业链条 &nbsp;&nbsp; 广州市人民政府",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5peEN1NGtGcW1pdTlxd2JiRUd4d2l3VHgzcGQxNTg1VGdUMkxfQ2JRWnI5MF90OGMwVGUzRDR2RzJCSjFtdTQ3d01QNmpJZGJ4NVpIeVprT3Y0VTNrbTIzUFBFSlZ2OUdyN1FVTVA5WQ?oc=5",
       "source": "Google News 人工智能",
-      "published": "Wed, 16 Dec 2026 07:08:00 GMT",
+      "published": "Thu, 17 Dec 2026 02:52:47 GMT",
       "category": "ai"
     },
     {
-      "title": "【专题报道】“安全不能等待”：聚焦人工智能安全 三大科技巨头",
-      "summary": "【专题报道】“安全不能等待”：聚焦人工智能安全 三大科技巨头在联合国发声 &nbsp;&nbsp; UN News",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE53NTlZQWZrY3FmV3BhUlFZT2RjM2FtQmszZXlidW9IYzB1SDlPazgyNlNRWlFNT1FaN3pzYkRxX1lTUWFVbmtpaWQ1X3lCZnpwRXZoZlF2VQ?oc=5",
+      "title": "生成式人工智能与中国制造业的智能化变革 - 财新",
+      "summary": "生成式人工智能与中国制造业的智能化变革 &nbsp;&nbsp; 财新",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE8wMEd4dGVIOS03SHZLRFZQcFJxX1dsazVyXzNMU1p4RVJQN2N4M3lNdDZZZXZkU1RrZWRNSEdPaGV0TUhJU2kxRklsMk83aVg1UXdDei1tV3YzOFhmV1Vkamt3?oc=5",
       "source": "Google News 人工智能",
-      "published": "Wed, 16 Dec 2026 01:10:23 GMT",
+      "published": "Thu, 17 Dec 2026 02:51:00 GMT",
       "category": "ai"
     },
     {
-      "title": "特朗普：美方愿意扩大对华芯片出口 - 国际电子商情",
-      "summary": "特朗普：美方愿意扩大对华芯片出口 &nbsp;&nbsp; 国际电子商情",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFB1Qkw3eU13X3A3TkdGb3VGR3h5ZW5WYk1SLXhDbkZyRmxaZUI5eE1xc0FwYUhTaTlBOXYzNzE0V1ZxS2ViTHU4d2lZbHZvTkRZOEE?oc=5",
+      "title": "中国军方曾试图采购被禁售的英伟达芯片，用于新疆马兰空军基地 ",
+      "summary": "中国军方曾试图采购被禁售的英伟达芯片，用于新疆马兰空军基地 &nbsp;&nbsp; RFI",
+      "url": "https://news.google.com/rss/articles/CBMiuwNBVV95cUxOWlA1d3pPeEYxWUdUQ3ZSdmJOcGFEeTg3Tk45aERod0FmOVlieXBCc2pnZXhzSElvWjhuYjFRLXFvbXBDRGhjbEs2eDdCbmswYkstMDA5Z2dBb1hiUmRCR1dfM1ZCaXpfOEllVF8wYkx5VkdpdmNYNFNhTC1QaWlCZ1JubjY2ZFdKMWhxNFhPRl91R0hBcXNNTkdZQ2kyYVJXUFJkZGZLdFlqQXRPYTNzbzI1YmM3Z0dsQzNrdjZ0bkwzd0ZBSG5Bd2ZURUJsaWRTWVlya3FIUzhQeXZuY3NITW1aalVaQUdGTktjSl96U0F4RFJHaVdnd3ZCZW5FbENlajBOcldKUnZxUWFuNHpHUS1MUVZ3R2pNc1hVTDNaUkZEVVNRd0NaRDh1RjYwVnljR2huSmlNcnA1UmdLdXRTTzdvb25XbnptQVZrQ2VGZXc1eXVOQ0RsUTB2WnNMSzFjNlJtcjB3c1VaaXpfcEEtNnFXcUtWb1hxWktlZlEzYWplRFFJczAtOVlFamgyN3dDMS0tM2x6U1RsTm9YVkNucEpTOW1DSGZJYzFUOW1DQWRyVHVtTzRiOG52SQ?oc=5",
       "source": "Google News 科技发展",
-      "published": "Wed, 16 Dec 2026 05:55:44 GMT",
+      "published": "Wed, 16 Dec 2026 15:39:10 GMT",
       "category": "tech"
     },
     {
-      "title": "芯片股或明年Q1触底！美银2027五大精选出炉 英伟达“落榜",
-      "summary": "芯片股或明年Q1触底！美银2027五大精选出炉 英伟达“落榜” &nbsp;&nbsp; 财联社",
-      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5KS2pEaFNtNWlNbTlsR1QwU3ZWSElMZHVTcVNSTHVrWmtkaV9vRGlwVWVuakNWMlF1azBDSWk5dkl6TE5mX1BFVA?oc=5",
+      "title": "千亿市值芯片龙头，两度炸板 - 21财经",
+      "summary": "千亿市值芯片龙头，两度炸板 &nbsp;&nbsp; 21财经",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQenJTeWdqRTRheUhteU1FcUdXTlVUUmRCM1d4RzdNM1IzMXk2eTBlR2NLd3QtMnNGUFNTSERDMEl1Q0V2RkpWWGVrbzdiRUU3bGhieVZyU2l0SjBWSWUtNWRDdnRkSUR2ckxOMHVLUTVMLVNxMnhFdy1SQllneXNTZWh6bFFHQUFYY2JUeQ?oc=5",
       "source": "Google News 科技发展",
-      "published": "Wed, 16 Dec 2026 03:22:00 GMT",
+      "published": "Thu, 17 Dec 2026 03:10:47 GMT",
       "category": "tech"
+    },
+    {
+      "title": "How to use evals to make GitHu",
+      "summary": "This step-by-step guide will help you make and improve the skills you use every ",
+      "url": "https://blog.github.com/ai-and-ml/github-copilot/how-to-use-evals-to-make-github-copilot-more-effective/",
+      "source": "GitHub Blog",
+      "published": "Wed, 16 Dec 2026 17:31:44 +0000",
+      "category": "github"
     },
     {
       "title": "How GitHub Copilot Fusion can ",
@@ -129,14 +137,6 @@
       "url": "https://blog.github.com/ai-and-ml/github-copilot/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks/",
       "source": "GitHub Blog",
       "published": "Tue, 15 Dec 2026 16:00:00 +0000",
-      "category": "github"
-    },
-    {
-      "title": "Update on the May 2026 GitHub ",
-      "summary": "We have completed our review of this incident. In this post, we’re sharing the r",
-      "url": "https://blog.github.com/security/update-on-the-may-2026-github-security-incident/",
-      "source": "GitHub Blog",
-      "published": "Thu, 10 Dec 2026 22:01:44 +0000",
       "category": "github"
     }
   ]
