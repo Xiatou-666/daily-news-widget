@@ -1,61 +1,69 @@
 {
-  "updated_at": "2026-12-17T03:33:59.246073+00:00",
+  "updated_at": "2026-12-18T02:46:58.754771+00:00",
   "categories": {
     "physics": [
       {
-        "title": "Critical charges and zero-ener",
-        "summary": "Thaller conjectured in 1992 that, for an electron with an anomalous magnetic mom",
-        "url": "https://arxiv.org/abs/2612.25807v1",
+        "title": "SOuPE: a Stevens Operator Util",
+        "summary": "Stevens equivalent operators provide a convenient basis for expressing crystal-f",
+        "url": "https://arxiv.org/abs/2612.27800v1",
         "source": "arXiv 量子物理",
-        "published": "2026-12-16T03:11:40Z",
+        "published": "2026-12-17T03:02:30Z",
         "category": "physics"
       },
       {
-        "title": "Satellite-based quantum steeri",
-        "summary": "The Gaussian quantum steering in free space is a key resource for satellite-base",
-        "url": "https://arxiv.org/abs/2612.25793v1",
+        "title": "Polarization-Resolved Photophy",
+        "summary": "4H polytype silicon carbide (4H-SiC) hosts two types of silicon vacancies, V1 an",
+        "url": "https://arxiv.org/abs/2612.27781v1",
         "source": "arXiv 量子物理",
-        "published": "2026-12-16T02:58:29Z",
+        "published": "2026-12-17T02:34:47Z",
         "category": "physics"
       }
     ],
     "ai": [
       {
-        "title": "广州着力完善覆盖“基础层—技术层—应用层”的人工智能产业链条",
-        "summary": "广州着力完善覆盖“基础层—技术层—应用层”的人工智能产业链条 &nbsp;&nbsp; 广州市人民政府",
-        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5peEN1NGtGcW1pdTlxd2JiRUd4d2l3VHgzcGQxNTg1VGdUMkxfQ2JRWnI5MF90OGMwVGUzRDR2RzJCSjFtdTQ3d01QNmpJZGJ4NVpIeVprT3Y0VTNrbTIzUFBFSlZ2OUdyN1FVTVA5WQ?oc=5",
+        "title": "AI智能体迭代加速 产业重心转向应用价值挖掘 - 新华网",
+        "summary": "AI智能体迭代加速 产业重心转向应用价值挖掘 &nbsp;&nbsp; 新华网",
+        "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1IeEJBY1RqcWxGZHhwZnQ4Q1FIVFQ4LWdwUlhQTnlhR0hoSDdPNkJmVXZsTXpWc1dZVkVSM3ZpaGhmckVIbzdtaTIybkJXVVBIT2hKLWZRT1VzY1VEajFuRGNhX3Nvei1oVEpDNlh3NW9Xb0hCRElzd0hLRDY?oc=5",
         "source": "Google News 人工智能",
-        "published": "Thu, 17 Dec 2026 02:52:47 GMT",
+        "published": "Fri, 18 Dec 2026 00:48:39 GMT",
         "category": "ai"
       },
       {
-        "title": "生成式人工智能与中国制造业的智能化变革 - 财新",
-        "summary": "生成式人工智能与中国制造业的智能化变革 &nbsp;&nbsp; 财新",
-        "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE8wMEd4dGVIOS03SHZLRFZQcFJxX1dsazVyXzNMU1p4RVJQN2N4M3lNdDZZZXZkU1RrZWRNSEdPaGV0TUhJU2kxRklsMk83aVg1UXdDei1tV3YzOFhmV1Vkamt3?oc=5",
+        "title": "用AI技术“擦亮”75年前的合影，老兵的思念有了“着落” -",
+        "summary": "用AI技术“擦亮”75年前的合影，老兵的思念有了“着落” &nbsp;&nbsp; 中华人民共和国国防部",
+        "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE10NHUzNTlubHNSWlZZbHB5bkJvYTI4MEs0Zm1tRlNYREE4T1ZlN1VUMHptZXMzbnRERVZ3aEl0b2RRZjAzb2x1em5mN3JVVm5ad09TZ2h5TDdvZWUtWnk0Ug?oc=5",
         "source": "Google News 人工智能",
-        "published": "Thu, 17 Dec 2026 02:51:00 GMT",
+        "published": "Fri, 18 Dec 2026 00:23:50 GMT",
         "category": "ai"
       }
     ],
     "tech": [
       {
-        "title": "中国军方曾试图采购被禁售的英伟达芯片，用于新疆马兰空军基地 ",
-        "summary": "中国军方曾试图采购被禁售的英伟达芯片，用于新疆马兰空军基地 &nbsp;&nbsp; RFI",
-        "url": "https://news.google.com/rss/articles/CBMiuwNBVV95cUxOWlA1d3pPeEYxWUdUQ3ZSdmJOcGFEeTg3Tk45aERod0FmOVlieXBCc2pnZXhzSElvWjhuYjFRLXFvbXBDRGhjbEs2eDdCbmswYkstMDA5Z2dBb1hiUmRCR1dfM1ZCaXpfOEllVF8wYkx5VkdpdmNYNFNhTC1QaWlCZ1JubjY2ZFdKMWhxNFhPRl91R0hBcXNNTkdZQ2kyYVJXUFJkZGZLdFlqQXRPYTNzbzI1YmM3Z0dsQzNrdjZ0bkwzd0ZBSG5Bd2ZURUJsaWRTWVlya3FIUzhQeXZuY3NITW1aalVaQUdGTktjSl96U0F4RFJHaVdnd3ZCZW5FbENlajBOcldKUnZxUWFuNHpHUS1MUVZ3R2pNc1hVTDNaUkZEVVNRd0NaRDh1RjYwVnljR2huSmlNcnA1UmdLdXRTTzdvb25XbnptQVZrQ2VGZXc1eXVOQ0RsUTB2WnNMSzFjNlJtcjB3c1VaaXpfcEEtNnFXcUtWb1hxWktlZlEzYWplRFFJczAtOVlFamgyN3dDMS0tM2x6U1RsTm9YVkNucEpTOW1DSGZJYzFUOW1DQWRyVHVtTzRiOG52SQ?oc=5",
+        "title": "美财长：H200是目前对华出口芯片上限，未来或逐步放宽 - ",
+        "summary": "美财长：H200是目前对华出口芯片上限，未来或逐步放宽 &nbsp;&nbsp; RFI",
+        "url": "https://news.google.com/rss/articles/CBMi7gJBVV95cUxOaFNoZ0Y1alBuN0tiWFFNcUM4VG5rcGQtVVRudktYSHZ1VGxFOVhnVmhfZjA5QnQ1bzJBbzNVYTZjdjdkTzdOSTNONmx3WnBxNWwyTnpnWUR0WXJQWVU5clZvZ2xxQ1dJRGJWUHF1SkU2UTlRalQ2WlFaTkNqNFlDWFVNOUhRMGoyRVg0R2tzYzBBTU5xUkpRSS1tX0Vjb3pGRUstaVZTSU1vNkpjVTlXMUV4SjBXbWVtZjhLdzBKM1JucFQ1SVQ4TDlsN2d2VVNMd0oxZkxMU3AxRm9CY09mQUlkVlo5R05oUC1Zc2FEdHhBeXR3SHRGQmk0VjdZNkE5WnJvSjBCR0kzQ2xJZWlLSG5OUWZoQnB2NFdqTktFNk9FajdnNDc2NGxpVGszNzU5cUNFSVY0b2diQkhnYk1Ld2pvX0t4aHB0M2k3VkRKYmlxbWVEbTFBRF9vY2lISFVrdmRPQUhsaU9LX3dLVEE?oc=5",
         "source": "Google News 科技发展",
-        "published": "Wed, 16 Dec 2026 15:39:10 GMT",
+        "published": "Thu, 17 Dec 2026 09:42:20 GMT",
         "category": "tech"
       },
       {
-        "title": "千亿市值芯片龙头，两度炸板 - 21财经",
-        "summary": "千亿市值芯片龙头，两度炸板 &nbsp;&nbsp; 21财经",
-        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQenJTeWdqRTRheUhteU1FcUdXTlVUUmRCM1d4RzdNM1IzMXk2eTBlR2NLd3QtMnNGUFNTSERDMEl1Q0V2RkpWWGVrbzdiRUU3bGhieVZyU2l0SjBWSWUtNWRDdnRkSUR2ckxOMHVLUTVMLVNxMnhFdy1SQllneXNTZWh6bFFHQUFYY2JUeQ?oc=5",
+        "title": "新能源汽车产量同比增长72.5% - 四川日报",
+        "summary": "新能源汽车产量同比增长72.5% &nbsp;&nbsp; 四川日报",
+        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE52UllMLURYRERoTDMtLWlhTFRzNlJxSTkxSXkxemFFS1RYMHR4WHN0b1R4dm40Y1JVcGVCMlM5aHB2SThSWHZoVWVENFVBcTI2VHI5Q1UtekFxLWlZUFhTdzFKSGNTc1JWakE?oc=5",
         "source": "Google News 科技发展",
-        "published": "Thu, 17 Dec 2026 03:10:47 GMT",
+        "published": "Thu, 17 Dec 2026 21:45:51 GMT",
         "category": "tech"
       }
     ],
     "github": [
+      {
+        "title": "How GitHub Copilot Fusion pick",
+        "summary": "Get answers to your top questions from GitHub Copilot Day, from how Copilot Fusi",
+        "url": "https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day/",
+        "source": "GitHub Blog",
+        "published": "Thu, 17 Dec 2026 23:34:10 +0000",
+        "category": "github"
+      },
       {
         "title": "How to use evals to make GitHu",
         "summary": "This step-by-step guide will help you make and improve the skills you use every ",
@@ -63,65 +71,65 @@
         "source": "GitHub Blog",
         "published": "Wed, 16 Dec 2026 17:31:44 +0000",
         "category": "github"
-      },
-      {
-        "title": "How GitHub Copilot Fusion can ",
-        "summary": "In a new analysis with Microsoft's AI for Good Lab, Copilot Fusion used an estim",
-        "url": "https://blog.github.com/ai-and-ml/github-copilot/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks/",
-        "source": "GitHub Blog",
-        "published": "Tue, 15 Dec 2026 16:00:00 +0000",
-        "category": "github"
       }
     ]
   },
   "items": [
     {
-      "title": "Critical charges and zero-ener",
-      "summary": "Thaller conjectured in 1992 that, for an electron with an anomalous magnetic mom",
-      "url": "https://arxiv.org/abs/2612.25807v1",
+      "title": "SOuPE: a Stevens Operator Util",
+      "summary": "Stevens equivalent operators provide a convenient basis for expressing crystal-f",
+      "url": "https://arxiv.org/abs/2612.27800v1",
       "source": "arXiv 量子物理",
-      "published": "2026-12-16T03:11:40Z",
+      "published": "2026-12-17T03:02:30Z",
       "category": "physics"
     },
     {
-      "title": "Satellite-based quantum steeri",
-      "summary": "The Gaussian quantum steering in free space is a key resource for satellite-base",
-      "url": "https://arxiv.org/abs/2612.25793v1",
+      "title": "Polarization-Resolved Photophy",
+      "summary": "4H polytype silicon carbide (4H-SiC) hosts two types of silicon vacancies, V1 an",
+      "url": "https://arxiv.org/abs/2612.27781v1",
       "source": "arXiv 量子物理",
-      "published": "2026-12-16T02:58:29Z",
+      "published": "2026-12-17T02:34:47Z",
       "category": "physics"
     },
     {
-      "title": "广州着力完善覆盖“基础层—技术层—应用层”的人工智能产业链条",
-      "summary": "广州着力完善覆盖“基础层—技术层—应用层”的人工智能产业链条 &nbsp;&nbsp; 广州市人民政府",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5peEN1NGtGcW1pdTlxd2JiRUd4d2l3VHgzcGQxNTg1VGdUMkxfQ2JRWnI5MF90OGMwVGUzRDR2RzJCSjFtdTQ3d01QNmpJZGJ4NVpIeVprT3Y0VTNrbTIzUFBFSlZ2OUdyN1FVTVA5WQ?oc=5",
+      "title": "AI智能体迭代加速 产业重心转向应用价值挖掘 - 新华网",
+      "summary": "AI智能体迭代加速 产业重心转向应用价值挖掘 &nbsp;&nbsp; 新华网",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1IeEJBY1RqcWxGZHhwZnQ4Q1FIVFQ4LWdwUlhQTnlhR0hoSDdPNkJmVXZsTXpWc1dZVkVSM3ZpaGhmckVIbzdtaTIybkJXVVBIT2hKLWZRT1VzY1VEajFuRGNhX3Nvei1oVEpDNlh3NW9Xb0hCRElzd0hLRDY?oc=5",
       "source": "Google News 人工智能",
-      "published": "Thu, 17 Dec 2026 02:52:47 GMT",
+      "published": "Fri, 18 Dec 2026 00:48:39 GMT",
       "category": "ai"
     },
     {
-      "title": "生成式人工智能与中国制造业的智能化变革 - 财新",
-      "summary": "生成式人工智能与中国制造业的智能化变革 &nbsp;&nbsp; 财新",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE8wMEd4dGVIOS03SHZLRFZQcFJxX1dsazVyXzNMU1p4RVJQN2N4M3lNdDZZZXZkU1RrZWRNSEdPaGV0TUhJU2kxRklsMk83aVg1UXdDei1tV3YzOFhmV1Vkamt3?oc=5",
+      "title": "用AI技术“擦亮”75年前的合影，老兵的思念有了“着落” -",
+      "summary": "用AI技术“擦亮”75年前的合影，老兵的思念有了“着落” &nbsp;&nbsp; 中华人民共和国国防部",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE10NHUzNTlubHNSWlZZbHB5bkJvYTI4MEs0Zm1tRlNYREE4T1ZlN1VUMHptZXMzbnRERVZ3aEl0b2RRZjAzb2x1em5mN3JVVm5ad09TZ2h5TDdvZWUtWnk0Ug?oc=5",
       "source": "Google News 人工智能",
-      "published": "Thu, 17 Dec 2026 02:51:00 GMT",
+      "published": "Fri, 18 Dec 2026 00:23:50 GMT",
       "category": "ai"
     },
     {
-      "title": "中国军方曾试图采购被禁售的英伟达芯片，用于新疆马兰空军基地 ",
-      "summary": "中国军方曾试图采购被禁售的英伟达芯片，用于新疆马兰空军基地 &nbsp;&nbsp; RFI",
-      "url": "https://news.google.com/rss/articles/CBMiuwNBVV95cUxOWlA1d3pPeEYxWUdUQ3ZSdmJOcGFEeTg3Tk45aERod0FmOVlieXBCc2pnZXhzSElvWjhuYjFRLXFvbXBDRGhjbEs2eDdCbmswYkstMDA5Z2dBb1hiUmRCR1dfM1ZCaXpfOEllVF8wYkx5VkdpdmNYNFNhTC1QaWlCZ1JubjY2ZFdKMWhxNFhPRl91R0hBcXNNTkdZQ2kyYVJXUFJkZGZLdFlqQXRPYTNzbzI1YmM3Z0dsQzNrdjZ0bkwzd0ZBSG5Bd2ZURUJsaWRTWVlya3FIUzhQeXZuY3NITW1aalVaQUdGTktjSl96U0F4RFJHaVdnd3ZCZW5FbENlajBOcldKUnZxUWFuNHpHUS1MUVZ3R2pNc1hVTDNaUkZEVVNRd0NaRDh1RjYwVnljR2huSmlNcnA1UmdLdXRTTzdvb25XbnptQVZrQ2VGZXc1eXVOQ0RsUTB2WnNMSzFjNlJtcjB3c1VaaXpfcEEtNnFXcUtWb1hxWktlZlEzYWplRFFJczAtOVlFamgyN3dDMS0tM2x6U1RsTm9YVkNucEpTOW1DSGZJYzFUOW1DQWRyVHVtTzRiOG52SQ?oc=5",
+      "title": "美财长：H200是目前对华出口芯片上限，未来或逐步放宽 - ",
+      "summary": "美财长：H200是目前对华出口芯片上限，未来或逐步放宽 &nbsp;&nbsp; RFI",
+      "url": "https://news.google.com/rss/articles/CBMi7gJBVV95cUxOaFNoZ0Y1alBuN0tiWFFNcUM4VG5rcGQtVVRudktYSHZ1VGxFOVhnVmhfZjA5QnQ1bzJBbzNVYTZjdjdkTzdOSTNONmx3WnBxNWwyTnpnWUR0WXJQWVU5clZvZ2xxQ1dJRGJWUHF1SkU2UTlRalQ2WlFaTkNqNFlDWFVNOUhRMGoyRVg0R2tzYzBBTU5xUkpRSS1tX0Vjb3pGRUstaVZTSU1vNkpjVTlXMUV4SjBXbWVtZjhLdzBKM1JucFQ1SVQ4TDlsN2d2VVNMd0oxZkxMU3AxRm9CY09mQUlkVlo5R05oUC1Zc2FEdHhBeXR3SHRGQmk0VjdZNkE5WnJvSjBCR0kzQ2xJZWlLSG5OUWZoQnB2NFdqTktFNk9FajdnNDc2NGxpVGszNzU5cUNFSVY0b2diQkhnYk1Ld2pvX0t4aHB0M2k3VkRKYmlxbWVEbTFBRF9vY2lISFVrdmRPQUhsaU9LX3dLVEE?oc=5",
       "source": "Google News 科技发展",
-      "published": "Wed, 16 Dec 2026 15:39:10 GMT",
+      "published": "Thu, 17 Dec 2026 09:42:20 GMT",
       "category": "tech"
     },
     {
-      "title": "千亿市值芯片龙头，两度炸板 - 21财经",
-      "summary": "千亿市值芯片龙头，两度炸板 &nbsp;&nbsp; 21财经",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQenJTeWdqRTRheUhteU1FcUdXTlVUUmRCM1d4RzdNM1IzMXk2eTBlR2NLd3QtMnNGUFNTSERDMEl1Q0V2RkpWWGVrbzdiRUU3bGhieVZyU2l0SjBWSWUtNWRDdnRkSUR2ckxOMHVLUTVMLVNxMnhFdy1SQllneXNTZWh6bFFHQUFYY2JUeQ?oc=5",
+      "title": "新能源汽车产量同比增长72.5% - 四川日报",
+      "summary": "新能源汽车产量同比增长72.5% &nbsp;&nbsp; 四川日报",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE52UllMLURYRERoTDMtLWlhTFRzNlJxSTkxSXkxemFFS1RYMHR4WHN0b1R4dm40Y1JVcGVCMlM5aHB2SThSWHZoVWVENFVBcTI2VHI5Q1UtekFxLWlZUFhTdzFKSGNTc1JWakE?oc=5",
       "source": "Google News 科技发展",
-      "published": "Thu, 17 Dec 2026 03:10:47 GMT",
+      "published": "Thu, 17 Dec 2026 21:45:51 GMT",
       "category": "tech"
+    },
+    {
+      "title": "How GitHub Copilot Fusion pick",
+      "summary": "Get answers to your top questions from GitHub Copilot Day, from how Copilot Fusi",
+      "url": "https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day/",
+      "source": "GitHub Blog",
+      "published": "Thu, 17 Dec 2026 23:34:10 +0000",
+      "category": "github"
     },
     {
       "title": "How to use evals to make GitHu",
@@ -129,14 +137,6 @@
       "url": "https://blog.github.com/ai-and-ml/github-copilot/how-to-use-evals-to-make-github-copilot-more-effective/",
       "source": "GitHub Blog",
       "published": "Wed, 16 Dec 2026 17:31:44 +0000",
-      "category": "github"
-    },
-    {
-      "title": "How GitHub Copilot Fusion can ",
-      "summary": "In a new analysis with Microsoft's AI for Good Lab, Copilot Fusion used an estim",
-      "url": "https://blog.github.com/ai-and-ml/github-copilot/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks/",
-      "source": "GitHub Blog",
-      "published": "Tue, 15 Dec 2026 16:00:00 +0000",
       "category": "github"
     }
   ]
